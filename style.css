@@ -1072,4 +1072,6 @@ html[data-theme="dark"] .btn-outline .ripple, html[data-theme="dark"] .lang-swit
   text-decoration: none; transition: all .15s ease; white-space: nowrap; }
 .teach-pill svg { width: 14px; height: 14px; flex-shrink: 0; }
 .teach-pill:hover { border-color: var(--gold); color: var(--gold); transform: translateY(-2px); }
+.teach-pill.is-locked { opacity: .5; cursor: not-allowed; border-style: dashed; user-select: none; }
+.teach-pill.is-locked:hover { border-color: var(--border); color: var(--text); transform: none; }
 @media (max-width: 600px) { .teach-inst h2 { font-size: 19px; } .teach-logo { width: 54px; height: 54px; } }
