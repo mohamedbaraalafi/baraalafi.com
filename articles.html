@@ -4,7 +4,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Writings</title>
-<link rel="stylesheet" href="style.css?v=202608010900">
+<script src="i18n.js?v=202612232200"></script>
+<script src="prefs.js?v=202612232200"></script>
+<link rel="preload" href="assets/fonts/ibm-plex-sans-arabic-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/ibm-plex-sans-arabic-500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=202612232200">
 <link rel="icon" href="assets/logo-circle.png">
 
 </head>
@@ -24,6 +28,7 @@
       <a href="teaching.html" data-i18n="nav_teaching">Teaching</a>
       <a href="cv.html" data-i18n="nav_cv">CV</a>
       <a href="contact.html" data-i18n="nav_contact">Contact</a>
+      <span class="nav-ink" aria-hidden="true"></span>
     </nav>
     <div class="nav-tools">
       <div class="lang-switch">
@@ -31,146 +36,150 @@
         <button data-lang="ar">AR</button>
       </div>
       <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
-        <svg id="theme-icon" viewBox="0 0 24 24" fill="none"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" stroke-width="2" stroke-linejoin="round"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
       </button>
       <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
     </div>
   </div>
 </header>
 
-<div class="page-header container reveal d1">
+<div class="band panel">
+  <svg class="mark" viewBox="236 132 570 706" fill="none" aria-hidden="true">
+    <g class="mark-base"><path pathLength="1" d="M548 841C602 840 602 840 625 837C691 828 739 802 771 760C807 711 814 634 787 578C763 528 715 495 643 480C630 477 631 475 647 469C719 444 759 395 760 330C762 240 696 181 581 171C558 169 403 169 401 171C398 174 399 177 406 183C413 190 411 190 436 190C476 189 534 189 540 190C624 199 668 246 668 327C668 408 627 456 550 467C542 468 548 468 430 470C380 470 379 470 369 475C345 486 329 506 324 535C324 537 324 577 324 654C323 780 323 774 320 784C316 799 307 812 299 815C294 816 295 814 300 807C307 798 312 786 314 776C316 767 316 752 316 653C317 513 317 521 323 505C334 480 352 463 384 449C398 443 397 445 397 422C398 376 410 339 438 300C443 293 443 292 434 281C402 243 379 203 354 142C351 136 349 133 347 135C346 136 346 136 346 205C346 285 345 277 352 283C363 293 362 306 350 315C344 319 344 320 343 334C341 372 339 374 336 339C335 321 335 319 330 316C317 306 316 293 328 282C330 280 332 278 332 277C333 275 333 140 332 137C331 131 328 134 322 149C301 201 273 249 246 282C236 293 236 293 246 306C274 346 289 387 292 439C294 463 293 763 291 774C286 804 275 821 256 829C247 832 245 838 251 840C254 841 458 841 548 841Z"/><path pathLength="1" d="M475 820C428 818 410 803 407 766C406 756 407 514 407 508C409 497 413 493 423 490C430 488 501 488 541 489C611 492 664 520 691 571C715 614 719 675 701 721C675 785 623 818 545 820C524 821 488 821 475 820Z"/></g>
+    <g class="mark-line"><path pathLength="1" d="M548 841C602 840 602 840 625 837C691 828 739 802 771 760C807 711 814 634 787 578C763 528 715 495 643 480C630 477 631 475 647 469C719 444 759 395 760 330C762 240 696 181 581 171C558 169 403 169 401 171C398 174 399 177 406 183C413 190 411 190 436 190C476 189 534 189 540 190C624 199 668 246 668 327C668 408 627 456 550 467C542 468 548 468 430 470C380 470 379 470 369 475C345 486 329 506 324 535C324 537 324 577 324 654C323 780 323 774 320 784C316 799 307 812 299 815C294 816 295 814 300 807C307 798 312 786 314 776C316 767 316 752 316 653C317 513 317 521 323 505C334 480 352 463 384 449C398 443 397 445 397 422C398 376 410 339 438 300C443 293 443 292 434 281C402 243 379 203 354 142C351 136 349 133 347 135C346 136 346 136 346 205C346 285 345 277 352 283C363 293 362 306 350 315C344 319 344 320 343 334C341 372 339 374 336 339C335 321 335 319 330 316C317 306 316 293 328 282C330 280 332 278 332 277C333 275 333 140 332 137C331 131 328 134 322 149C301 201 273 249 246 282C236 293 236 293 246 306C274 346 289 387 292 439C294 463 293 763 291 774C286 804 275 821 256 829C247 832 245 838 251 840C254 841 458 841 548 841Z"/><path pathLength="1" d="M475 820C428 818 410 803 407 766C406 756 407 514 407 508C409 497 413 493 423 490C430 488 501 488 541 489C611 492 664 520 691 571C715 614 719 675 701 721C675 785 623 818 545 820C524 821 488 821 475 820Z"/></g>
+  </svg>
+<div class="page-header container">
   <h1 data-i18n="page_art_title">Writings &amp; posts</h1>
-  <p style="margin-top:10px; max-width:60ch; font-size:16px;" data-i18n="page_art_sub">Opinion Writings &amp; Blog Posts.</p>
-  <div class="accent-underline"></div>
+  <p class="lead-sub" data-i18n="page_art_sub">Opinion Writings &amp; Blog Posts.</p>
 </div>
-<section style="padding-top:0;">
+</div>
+<section>
   <div class="container article-grid">
       <a href="article-tunisia-finance-error.html" class="article-card">
-          <div class="article-card-media"><img src="assets/articles/article-tunisia-finance-error.jpg" alt="Between Forecast and Execution: How Reliable Are Government Budget Forecasts?" loading="lazy"></div>
+          <div class="article-card-media"><img src="assets/articles/list/article-tunisia-finance-error.jpg" alt="Between Forecast and Execution: How Reliable Are Government Budget Forecasts?" loading="lazy"></div>
           <div class="article-card-body">
-            <div class="pub-meta-row"><span class="tag" data-i18n="art16_date">October 2026</span><span class="badge badge-eco"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M17 7h4v4"/></svg><span data-i18n="topic_eco">Economy</span></span></div>
+            <div class="pub-meta-row"><span class="tag" data-i18n="art16_date">October 2026</span><span class="badge badge-eco"><span data-i18n="topic_eco">Economy</span></span></div>
             <h3 data-i18n="art16_title">Between Forecast and Execution: How Reliable Are Government Budget Forecasts?</h3>
             <p class="article-card-lede" data-i18n="art16_lede">How close do actual budget outturns come to what governments plan?</p>
             <span class="link-more" data-i18n="read_more">Read →</span>
           </div>
       </a>
       <a href="article-melenchon.html" class="article-card">
-          <div class="article-card-media"><img src="assets/articles/article-melenchon.jpg" alt="Cancellation of the Debt Held by the ECB: What Is Jean-Luc Mélenchon’s Proposal Really Worth?" loading="lazy"></div>
+          <div class="article-card-media"><img src="assets/articles/list/article-melenchon.jpg" alt="Cancellation of the Debt Held by the ECB: What Is Jean-Luc Mélenchon’s Proposal Really Worth?" loading="lazy"></div>
           <div class="article-card-body">
-            <div class="pub-meta-row"><span class="tag" data-i18n="art15_date">September 2026</span><span class="badge badge-eco"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M17 7h4v4"/></svg><span data-i18n="topic_eco">Economy</span></span></div>
+            <div class="pub-meta-row"><span class="tag" data-i18n="art15_date">September 2026</span><span class="badge badge-eco"><span data-i18n="topic_eco">Economy</span></span></div>
             <h3 data-i18n="art15_title">Cancellation of the Debt Held by the ECB: What Is Jean-Luc Mélenchon’s Proposal Really Worth?</h3>
             <p class="article-card-lede" data-i18n="art15_lede">What would cancellation really change for the central bank and public finances?</p>
             <span class="link-more" data-i18n="read_more">Read →</span>
           </div>
       </a>
       <a href="article-tunisie-fmi.html" class="article-card">
-          <div class="article-card-media"><img src="assets/articles/fmi-tunisie-cover.jpg" alt="Walking Away from the IMF: Has Borrowing Ended, or Has the Lender Changed?" loading="lazy"></div>
+          <div class="article-card-media"><img src="assets/articles/list/fmi-tunisie-cover.jpg" alt="Walking Away from the IMF: Has Borrowing Ended, or Has the Lender Changed?" loading="lazy"></div>
           <div class="article-card-body">
-            <div class="pub-meta-row"><span class="tag" data-i18n="art14_date">September 2026</span><span class="badge badge-eco"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M17 7h4v4"/></svg><span data-i18n="topic_eco">Economy</span></span></div>
+            <div class="pub-meta-row"><span class="tag" data-i18n="art14_date">September 2026</span><span class="badge badge-eco"><span data-i18n="topic_eco">Economy</span></span></div>
             <h3 data-i18n="art14_title">Walking Away from the IMF: Has Borrowing Ended, or Has the Lender Changed?</h3>
             <p class="article-card-lede" data-i18n="art14_lede">Between the Rhetoric of Sovereignty and the Reality of Public Financing.</p>
             <span class="link-more" data-i18n="read_more">Read →</span>
           </div>
       </a>
       <a href="article-subventions-alimentaires.html" class="article-card">
-          <div class="article-card-media"><img src="assets/articles/subventions-alimentaires-cover.jpg" alt="Food Subsidies: Between Social Protection and Public Health Concerns" loading="lazy"></div>
+          <div class="article-card-media"><img src="assets/articles/list/subventions-alimentaires-cover.jpg" alt="Food Subsidies: Between Social Protection and Public Health Concerns" loading="lazy"></div>
           <div class="article-card-body">
-            <div class="pub-meta-row"><span class="tag" data-i18n="art2_date">December 2025</span><span class="badge badge-social"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg><span data-i18n="topic_social">Society</span></span></div>
+            <div class="pub-meta-row"><span class="tag" data-i18n="art2_date">December 2025</span><span class="badge badge-social"><span data-i18n="topic_social">Society</span></span></div>
             <h3 data-i18n="art2_title">Food Subsidies: Between Social Protection and Public Health Concerns</h3>
             <p class="article-card-lede" data-i18n="art2_lede">When a policy built to fight hunger ends up subsidising diabetes: is it time to rethink food subsidies?</p>
             <span class="link-more" data-i18n="read_more">Read →</span>
           </div>
       </a>
       <a href="article-maroc.html" class="article-card">
-          <div class="article-card-media"><img src="assets/articles/morocco-model-cover.jpg" alt="Morocco's Development Model: Investment, Infrastructure and Competitiveness" loading="lazy"></div>
+          <div class="article-card-media"><img src="assets/articles/list/morocco-model-cover.jpg" alt="Morocco's Development Model: Investment, Infrastructure and Competitiveness" loading="lazy"></div>
           <div class="article-card-body">
-            <div class="pub-meta-row"><span class="tag" data-i18n="art3_date">December 2025</span><span class="badge badge-eco"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M17 7h4v4"/></svg><span data-i18n="topic_eco">Economy</span></span></div>
+            <div class="pub-meta-row"><span class="tag" data-i18n="art3_date">December 2025</span><span class="badge badge-eco"><span data-i18n="topic_eco">Economy</span></span></div>
             <h3 data-i18n="art3_title">Morocco's Development Model: Investment, Infrastructure and Competitiveness</h3>
             <p class="article-card-lede" data-i18n="art3_lede">Lessons from Morocco's experience: why development needs a long-term vision.</p>
             <span class="link-more" data-i18n="read_more">Read →</span>
           </div>
       </a>
       <a href="article-dinar.html" class="article-card">
-          <div class="article-card-media"><img src="assets/articles/dinar-cover.jpg" alt="Is the Exchange Rate Enough to Measure Currency Strength? Lessons from Africa" loading="lazy"></div>
+          <div class="article-card-media"><img src="assets/articles/list/dinar-cover.jpg" alt="Is the Exchange Rate Enough to Measure Currency Strength? Lessons from Africa" loading="lazy"></div>
           <div class="article-card-body">
-            <div class="pub-meta-row"><span class="tag" data-i18n="art4_date">November 2025</span><span class="badge badge-eco"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M17 7h4v4"/></svg><span data-i18n="topic_eco">Economy</span></span></div>
+            <div class="pub-meta-row"><span class="tag" data-i18n="art4_date">November 2025</span><span class="badge badge-eco"><span data-i18n="topic_eco">Economy</span></span></div>
             <h3 data-i18n="art4_title">Is the Exchange Rate Enough to Measure Currency Strength? Lessons from Africa</h3>
             <p class="article-card-lede" data-i18n="art4_lede">A cost-of-living comparison across 9 African countries, beyond the nominal exchange rate.</p>
             <span class="link-more" data-i18n="read_more">Read →</span>
           </div>
       </a>
       <a href="article-vote-usa.html" class="article-card">
-          <div class="article-card-media"><img src="assets/articles/us-vote-cover.jpg" alt="Voting in the United States: Beyond Common Assumptions About Political Parties" loading="lazy"></div>
+          <div class="article-card-media"><img src="assets/articles/list/us-vote-cover.jpg" alt="Voting in the United States: Beyond Common Assumptions About Political Parties" loading="lazy"></div>
           <div class="article-card-body">
-            <div class="pub-meta-row"><span class="tag" data-i18n="art5_date">November 2025</span><span class="badge badge-politique"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V9M10 21V9M14 21V9M19 21V9"/><path d="M2 9l10-6 10 6"/></svg><span data-i18n="topic_politique">Politics</span></span></div>
+            <div class="pub-meta-row"><span class="tag" data-i18n="art5_date">November 2025</span><span class="badge badge-politique"><span data-i18n="topic_politique">Politics</span></span></div>
             <h3 data-i18n="art5_title">Voting in the United States: Beyond Common Assumptions About Political Parties</h3>
             <p class="article-card-lede" data-i18n="art5_lede">Is the Democratic Party still the party of the poor?</p>
             <span class="link-more" data-i18n="read_more">Read →</span>
           </div>
       </a>
       <a href="article-reconstruction-mena.html" class="article-card">
-          <div class="article-card-media"><img src="assets/articles/reconstruction-mena-cover.jpg" alt="Reconstruction in the Middle East: A comparison between regional contributions" loading="lazy"></div>
+          <div class="article-card-media"><img src="assets/articles/list/reconstruction-mena-cover.jpg" alt="Reconstruction in the Middle East: A comparison between regional contributions" loading="lazy"></div>
           <div class="article-card-body">
-            <div class="pub-meta-row"><span class="tag" data-i18n="art7_date">September 2025</span><span class="badge badge-politique"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V9M10 21V9M14 21V9M19 21V9"/><path d="M2 9l10-6 10 6"/></svg><span data-i18n="topic_politique">Politics</span></span></div>
+            <div class="pub-meta-row"><span class="tag" data-i18n="art7_date">September 2025</span><span class="badge badge-politique"><span data-i18n="topic_politique">Politics</span></span></div>
             <h3 data-i18n="art7_title">Reconstruction in the Middle East: A comparison between regional contributions</h3>
             <p class="article-card-lede" data-i18n="art7_lede">After every war... who rebuilds what wars destroy in the Middle East?</p>
             <span class="link-more" data-i18n="read_more">Read →</span>
           </div>
       </a>
       <a href="article-lebanon-20-ans.html" class="article-card">
-          <div class="article-card-media"><img src="assets/articles/lebanon-20-ans-cover.jpg" alt="Lebanon: Two Lost Decades of Economic Growth?" loading="lazy"></div>
+          <div class="article-card-media"><img src="assets/articles/list/lebanon-20-ans-cover.jpg" alt="Lebanon: Two Lost Decades of Economic Growth?" loading="lazy"></div>
           <div class="article-card-body">
-            <div class="pub-meta-row"><span class="tag" data-i18n="art8_date">September 2025</span><span class="badge badge-eco"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M17 7h4v4"/></svg><span data-i18n="topic_eco">Economy</span></span></div>
+            <div class="pub-meta-row"><span class="tag" data-i18n="art8_date">September 2025</span><span class="badge badge-eco"><span data-i18n="topic_eco">Economy</span></span></div>
             <h3 data-i18n="art8_title">Lebanon: Two Lost Decades of Economic Growth?</h3>
             <p class="article-card-lede" data-i18n="art8_lede">How did Lebanon lose twenty years of economic development?</p>
             <span class="link-more" data-i18n="read_more">Read →</span>
           </div>
       </a>
       <a href="article-us-gulf-investments.html" class="article-card">
-          <div class="article-card-media"><img src="assets/articles/us-gulf-investments-cover.jpg" alt="Cross-Investment Between the United States and Gulf Countries: What the Data Show" loading="lazy"></div>
+          <div class="article-card-media"><img src="assets/articles/list/us-gulf-investments-cover.jpg" alt="Cross-Investment Between the United States and Gulf Countries: What the Data Show" loading="lazy"></div>
           <div class="article-card-body">
-            <div class="pub-meta-row"><span class="tag" data-i18n="art10_date">May 2025</span><span class="badge badge-eco"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M17 7h4v4"/></svg><span data-i18n="topic_eco">Economy</span></span></div>
+            <div class="pub-meta-row"><span class="tag" data-i18n="art10_date">May 2025</span><span class="badge badge-eco"><span data-i18n="topic_eco">Economy</span></span></div>
             <h3 data-i18n="art10_title">Cross-Investment Between the United States and Gulf Countries: What the Data Show</h3>
             <p class="article-card-lede" data-i18n="art10_lede">An economic relationship often framed as unbalanced — what do foreign direct investment figures really show?</p>
             <span class="link-more" data-i18n="read_more">Read →</span>
           </div>
       </a>
 
-
-
-      <a href="#" class="article-card">
-          <div class="article-card-media"><img src="assets/articles/lepen-cover.jpg" alt="The Marine Le Pen Case: Judicial Transparency and Democratic Process in France" loading="lazy"></div>
+      <div class="article-card is-soon">
+          <div class="article-card-media"><img src="assets/articles/list/lepen-cover.jpg" alt="The Marine Le Pen Case: Judicial Transparency and Democratic Process in France" loading="lazy"></div>
           <div class="article-card-body">
-            <div class="pub-meta-row"><span class="tag" data-i18n="art11_date">April 2025</span><span class="badge badge-politique"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V9M10 21V9M14 21V9M19 21V9"/><path d="M2 9l10-6 10 6"/></svg><span data-i18n="topic_politique">Politics</span></span></div>
+            <div class="pub-meta-row"><span class="tag" data-i18n="art11_date">April 2025</span><span class="badge badge-politique"><span data-i18n="topic_politique">Politics</span></span></div>
             <h3 data-i18n="art11_title">The Marine Le Pen Case: Judicial Transparency and Democratic Process in France</h3>
             <p class="article-card-lede" data-i18n="art11_lede">Coming soon</p>
             <span class="link-more" data-i18n="under_review">Under Review</span>
           </div>
-      </a>
+      </div>
 
-      <a href="#" class="article-card">
-          <div class="article-card-media"><img src="assets/articles/trump-reform-cover.jpg" alt="Implementing Political Platforms: The Case of Donald Trump" loading="lazy"></div>
+      <div class="article-card is-soon">
+          <div class="article-card-media"><img src="assets/articles/list/trump-reform-cover.jpg" alt="Implementing Political Platforms: The Case of Donald Trump" loading="lazy"></div>
           <div class="article-card-body">
-            <div class="pub-meta-row"><span class="tag" data-i18n="art12_date">April 2025</span><span class="badge badge-politique"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V9M10 21V9M14 21V9M19 21V9"/><path d="M2 9l10-6 10 6"/></svg><span data-i18n="topic_politique">Politics</span></span></div>
+            <div class="pub-meta-row"><span class="tag" data-i18n="art12_date">April 2025</span><span class="badge badge-politique"><span data-i18n="topic_politique">Politics</span></span></div>
             <h3 data-i18n="art12_title">Implementing Political Platforms: The Case of Donald Trump</h3>
             <p class="article-card-lede" data-i18n="art12_lede">Coming soon</p>
             <span class="link-more" data-i18n="under_review">Under Review</span>
           </div>
-      </a>
-      
-      
+      </div>
+
+
   </div>
 </section>
 
-<footer class="site-footer">
+<footer class="site-footer panel">
   <div class="container">
     <div class="footer-grid">
       <div>
-        <div class="brand" style="margin-bottom:14px;">
-          <img src="assets/logo-circle.png" alt="MBL" style="width:38px;height:38px;">
-          <span class="brand-text"><b style="color:#fff;" data-i18n="brand_name">Baraa Lafi</b></span>
+        <div class="brand">
+          <img src="assets/logo-circle.png" alt="MBL">
+          <span class="brand-text"><b data-i18n="brand_name">Baraa Lafi</b></span>
         </div>
-        <p data-i18n="hero_lead" style="max-width:38ch;">Young economics researcher, currently studying at the Paris School of Economics. My work focuses on economic growth, institutions and development.</p>
+        <p data-i18n="hero_lead">Master's student at the Paris School of Economics, interested in monetary–fiscal interaction, sovereign risk and public finances in the euro area.</p>
       </div>
       <div>
         <h4 data-i18n="footer_quick">Quick links</h4>
@@ -184,7 +193,7 @@
         <h4 data-i18n="footer_contact">Contact</h4>
         <a href="mailto:baraa@baraalafi.com">baraa@baraalafi.com</a>
         <a href="contact.html" data-i18n="nav_contact">Contact</a>
-        <div class="socials" style="margin-top:12px;">
+        <div class="socials">
           <a href="https://www.researchgate.net/profile/Baraa-Lafi?ev=hdr_xprf" target="_blank" rel="noopener" aria-label="ResearchGate">R</a>
           <a href="https://www.linkedin.com/in/baraa-lafi-/?skipRedirect=true" target="_blank" rel="noopener" aria-label="LinkedIn">in</a>
           <a href="https://x.com/baraa_lafi_" target="_blank" rel="noopener" aria-label="X">X</a>
@@ -199,6 +208,6 @@
   </div>
 </footer>
 <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
-<script src="app.js"></script>
+<script src="app.js?v=202612232200"></script>
 </body>
 </html>

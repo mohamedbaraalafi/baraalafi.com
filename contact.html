@@ -4,7 +4,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Contact</title>
-<link rel="stylesheet" href="style.css?v=202608030947">
+<script src="i18n.js?v=202612232200"></script>
+<script src="prefs.js?v=202612232200"></script>
+<link rel="preload" href="assets/fonts/ibm-plex-sans-arabic-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/ibm-plex-sans-arabic-500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=202612232200">
 <link rel="icon" href="assets/logo-circle.png">
 
 </head>
@@ -24,6 +28,7 @@
       <a href="teaching.html" data-i18n="nav_teaching">Teaching</a>
       <a href="cv.html" data-i18n="nav_cv">CV</a>
       <a href="contact.html" data-i18n="nav_contact" class="active">Contact</a>
+      <span class="nav-ink" aria-hidden="true"></span>
     </nav>
     <div class="nav-tools">
       <div class="lang-switch">
@@ -31,167 +36,82 @@
         <button data-lang="ar">AR</button>
       </div>
       <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
-        <svg id="theme-icon" viewBox="0 0 24 24" fill="none"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" stroke-width="2" stroke-linejoin="round"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
       </button>
       <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
     </div>
   </div>
 </header>
 
-<div class="page-header container reveal d1">
-  <span class="eyebrow" data-i18n="contact_eyebrow">Get in touch</span>
+<div class="band panel">
+  <svg class="mark" viewBox="236 132 570 706" fill="none" aria-hidden="true">
+    <g class="mark-base"><path pathLength="1" d="M548 841C602 840 602 840 625 837C691 828 739 802 771 760C807 711 814 634 787 578C763 528 715 495 643 480C630 477 631 475 647 469C719 444 759 395 760 330C762 240 696 181 581 171C558 169 403 169 401 171C398 174 399 177 406 183C413 190 411 190 436 190C476 189 534 189 540 190C624 199 668 246 668 327C668 408 627 456 550 467C542 468 548 468 430 470C380 470 379 470 369 475C345 486 329 506 324 535C324 537 324 577 324 654C323 780 323 774 320 784C316 799 307 812 299 815C294 816 295 814 300 807C307 798 312 786 314 776C316 767 316 752 316 653C317 513 317 521 323 505C334 480 352 463 384 449C398 443 397 445 397 422C398 376 410 339 438 300C443 293 443 292 434 281C402 243 379 203 354 142C351 136 349 133 347 135C346 136 346 136 346 205C346 285 345 277 352 283C363 293 362 306 350 315C344 319 344 320 343 334C341 372 339 374 336 339C335 321 335 319 330 316C317 306 316 293 328 282C330 280 332 278 332 277C333 275 333 140 332 137C331 131 328 134 322 149C301 201 273 249 246 282C236 293 236 293 246 306C274 346 289 387 292 439C294 463 293 763 291 774C286 804 275 821 256 829C247 832 245 838 251 840C254 841 458 841 548 841Z"/><path pathLength="1" d="M475 820C428 818 410 803 407 766C406 756 407 514 407 508C409 497 413 493 423 490C430 488 501 488 541 489C611 492 664 520 691 571C715 614 719 675 701 721C675 785 623 818 545 820C524 821 488 821 475 820Z"/></g>
+    <g class="mark-line"><path pathLength="1" d="M548 841C602 840 602 840 625 837C691 828 739 802 771 760C807 711 814 634 787 578C763 528 715 495 643 480C630 477 631 475 647 469C719 444 759 395 760 330C762 240 696 181 581 171C558 169 403 169 401 171C398 174 399 177 406 183C413 190 411 190 436 190C476 189 534 189 540 190C624 199 668 246 668 327C668 408 627 456 550 467C542 468 548 468 430 470C380 470 379 470 369 475C345 486 329 506 324 535C324 537 324 577 324 654C323 780 323 774 320 784C316 799 307 812 299 815C294 816 295 814 300 807C307 798 312 786 314 776C316 767 316 752 316 653C317 513 317 521 323 505C334 480 352 463 384 449C398 443 397 445 397 422C398 376 410 339 438 300C443 293 443 292 434 281C402 243 379 203 354 142C351 136 349 133 347 135C346 136 346 136 346 205C346 285 345 277 352 283C363 293 362 306 350 315C344 319 344 320 343 334C341 372 339 374 336 339C335 321 335 319 330 316C317 306 316 293 328 282C330 280 332 278 332 277C333 275 333 140 332 137C331 131 328 134 322 149C301 201 273 249 246 282C236 293 236 293 246 306C274 346 289 387 292 439C294 463 293 763 291 774C286 804 275 821 256 829C247 832 245 838 251 840C254 841 458 841 548 841Z"/><path pathLength="1" d="M475 820C428 818 410 803 407 766C406 756 407 514 407 508C409 497 413 493 423 490C430 488 501 488 541 489C611 492 664 520 691 571C715 614 719 675 701 721C675 785 623 818 545 820C524 821 488 821 475 820Z"/></g>
+  </svg>
+<div class="page-header container">
   <h1 data-i18n="page_contact_title">Contact</h1>
+  <p class="side-head" data-i18n="contact_eyebrow">Get in touch</p>
   <p class="lead-sub" data-i18n="page_contact_sub">For any question about my work, a collaboration or a request for replication data, feel free to write to me.</p>
-  <div class="accent-underline"></div>
+</div>
 </div>
 
-<section style="padding-top:0;">
-  <div class="container">
-    <div class="contact-layout">
-
-      <!-- Simple, elegant contact panel: no subject line needed — just say what
-           you're after (the pill's width is fixed to the longest possible word,
-           so the sentence never jumps as it rotates), and the email is right
-           there, ready to write to. -->
-      <div class="compose-panel reveal d1">
-        <div class="compose-card" id="composeCard">
-          <span class="eyebrow" style="margin:0;" data-i18n="compose_eyebrow">Reach out</span>
-          <p class="compose-need">
-            <span id="composeNeedPrefix">Need</span>
-            <span class="rotator-pill">
-              <span class="rotator-icon" id="composeWordIcon" aria-hidden="true"></span>
-              <span class="rotator-word" id="composeWord">data</span>
-            </span><span id="composeQMark">?</span>
-            <span id="composeNeedSuffix">I'd love to hear from you.</span>
-          </p>
-
-          <div class="email-reveal">
-            <span class="email-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg>
-            </span>
-            <a class="email-link" id="emailLink" href="mailto:baraa@baraalafi.com">baraa@baraalafi.com</a>
-            <button type="button" class="email-copy" id="emailCopyBtn" data-email="baraa@baraalafi.com" aria-label="Copy email address">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg>
-            </button>
-            <span class="email-copy-label" id="emailCopyLabel" data-i18n="email_copy_label">Copied!</span>
-          </div>
+<section>
+  <div class="container split">
+    <p class="side-head" data-i18n="compose_eyebrow">Reach out</p>
+    <div>
+      <!-- All the words share one cell of the pill, so it is always as wide as the longest. -->
+      <div class="compose">
+        <p class="compose-need"><span data-i18n="contact_need_prefix">Need</span> <span class="nowrap"><span id="composeWord" class="word-pill"><span class="is-on" data-i18n="contact_word_1">data</span><span data-i18n="contact_word_2">a collaboration</span><span data-i18n="contact_word_3">an interview</span><span data-i18n="contact_word_4">to say hello</span><span data-i18n="contact_word_5">feedback</span></span> <span data-i18n="qmark">?</span></span>
+          <span id="composeNeedSuffix" data-i18n="contact_need_suffix">I'd love to hear from you.</span></p>
+        <div class="email-line">
+          <a class="email-link" id="emailLink" href="mailto:baraa@baraalafi.com">baraa@baraalafi.com</a>
+          <button type="button" class="email-copy" id="emailCopyBtn" data-email="baraa@baraalafi.com" aria-label="Copy email address"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg></button>
+          <span class="email-copy-label" id="emailCopyLabel" role="status" data-i18n="email_copy_label">Copied!</span>
         </div>
       </div>
 
-      <!-- Tiles: social + location, with a live availability clock -->
-      <div class="contact-list reveal d2">
-        <a class="contact-tile tile-linkedin is-cta" href="https://www.linkedin.com/in/baraa-lafi-/?skipRedirect=true" target="_blank" rel="noopener">
-          <span class="contact-tile-text">
-            <b data-i18n="contact_linkedin_cta">Connect on LinkedIn</b>
-            <span>Baraa Lafi</span>
-          </span>
-          <span class="contact-tile-icon badge-linkedin">
-            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zM7.119 20.452H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
-          </span>
+      <div class="contact-rows">
+        <a class="contact-row" href="https://www.linkedin.com/in/baraa-lafi-/?skipRedirect=true" target="_blank" rel="noopener">
+          <b data-i18n="contact_linkedin_cta">Connect on LinkedIn</b>
+          <span class="contact-value">Baraa Lafi</span>
+          <span class="contact-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zM7.119 20.452H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></span>
         </a>
-        <a class="contact-tile tile-researchgate" href="https://www.researchgate.net/profile/Baraa-Lafi?ev=hdr_xprf" target="_blank" rel="noopener">
-          <span class="contact-tile-text">
-            <b data-i18n="contact_tile_researchgate">ResearchGate</b>
-            <span data-i18n="contact_tile_view_profile">View profile</span>
-          </span>
-          <span class="contact-tile-icon badge-researchgate">
-            <svg viewBox="0 0 448 512" fill="currentColor"><path d="M0 32v448h448V32H0zm262.2 334.4c-6.6 3-33.2 6-50-14.2-9.2-10.6-25.3-33.3-42.2-63.6-8.9 0-14.7 0-21.4-.6v46.4c0 23.5 6 21.2 25.8 23.9v8.1c-6.9-.3-23.1-.8-35.6-.8-13.1 0-26.1.6-33.6.8v-8.1c15.5-2.9 22-1.3 22-23.9V225c0-22.6-6.4-21-22-23.9V193c25.8 1 53.1-.6 70.9-.6 31.7 0 55.9 14.4 55.9 45.6 0 21.1-16.7 42.2-39.2 47.5 13.6 24.2 30 45.6 42.2 58.9 7.2 7.8 17.2 14.7 27.2 14.7v7.3zm22.9-135c-23.3 0-32.2-15.7-32.2-32.2V167c0-12.2 8.8-30.4 34-30.4s30.4 17.9 30.4 17.9l-10.7 7.2s-5.5-12.5-19.7-12.5c-7.9 0-19.7 7.3-19.7 19.7v26.8c0 13.4 6.6 23.3 17.9 23.3 14.1 0 21.5-10.9 21.5-26.8h-17.9v-10.7h30.4c0 20.5 4.7 49.9-34 49.9zm-116.5 44.7c-9.4 0-13.6-.3-20-.8v-69.7c6.4-.6 15-.6 22.5-.6 23.3 0 37.2 12.2 37.2 34.5 0 21.9-15 36.6-39.7 36.6z"/></svg>
-          </span>
+        <a class="contact-row" href="https://www.researchgate.net/profile/Baraa-Lafi?ev=hdr_xprf" target="_blank" rel="noopener">
+          <b data-i18n="contact_tile_researchgate">ResearchGate</b>
+          <span class="contact-value"><span data-i18n="contact_tile_view_profile">View profile</span></span>
+          <span class="contact-icon" aria-hidden="true"><svg viewBox="0 0 448 512" fill="currentColor"><path d="M0 32v448h448V32H0zm262.2 334.4c-6.6 3-33.2 6-50-14.2-9.2-10.6-25.3-33.3-42.2-63.6-8.9 0-14.7 0-21.4-.6v46.4c0 23.5 6 21.2 25.8 23.9v8.1c-6.9-.3-23.1-.8-35.6-.8-13.1 0-26.1.6-33.6.8v-8.1c15.5-2.9 22-1.3 22-23.9V225c0-22.6-6.4-21-22-23.9V193c25.8 1 53.1-.6 70.9-.6 31.7 0 55.9 14.4 55.9 45.6 0 21.1-16.7 42.2-39.2 47.5 13.6 24.2 30 45.6 42.2 58.9 7.2 7.8 17.2 14.7 27.2 14.7v7.3zm22.9-135c-23.3 0-32.2-15.7-32.2-32.2V167c0-12.2 8.8-30.4 34-30.4s30.4 17.9 30.4 17.9l-10.7 7.2s-5.5-12.5-19.7-12.5c-7.9 0-19.7 7.3-19.7 19.7v26.8c0 13.4 6.6 23.3 17.9 23.3 14.1 0 21.5-10.9 21.5-26.8h-17.9v-10.7h30.4c0 20.5 4.7 49.9-34 49.9zm-116.5 44.7c-9.4 0-13.6-.3-20-.8v-69.7c6.4-.6 15-.6 22.5-.6 23.3 0 37.2 12.2 37.2 34.5 0 21.9-15 36.6-39.7 36.6z"/></svg></span>
         </a>
-        <a class="contact-tile tile-x" href="https://x.com/baraa_lafi_" target="_blank" rel="noopener">
-          <span class="contact-tile-text">
-            <b data-i18n="contact_tile_x">X (Twitter)</b>
-            <span>@baraa_lafi_</span>
-          </span>
-          <span class="contact-tile-icon badge-x">
-            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
-          </span>
+        <a class="contact-row" href="https://x.com/baraa_lafi_" target="_blank" rel="noopener">
+          <b data-i18n="contact_tile_x">X (Twitter)</b>
+          <span class="contact-value"><bdi>@baraa_lafi_</bdi></span>
+          <span class="contact-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></span>
         </a>
-        <a class="contact-tile tile-facebook" href="https://www.facebook.com/mbaraalafi" target="_blank" rel="noopener">
-          <span class="contact-tile-text">
-            <b data-i18n="contact_tile_facebook">Facebook</b>
-            <span>mbaraalafi</span>
-          </span>
-          <span class="contact-tile-icon badge-facebook">
-            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M22.675 0h-21.35C.595 0 0 .592 0 1.326v21.348C0 23.408.595 24 1.325 24h11.495v-9.294H9.692v-3.622h3.128V8.413c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.763v2.313h3.587l-.467 3.622h-3.12V24h6.116C23.408 24 24 23.408 24 22.674V1.326C24 .592 23.408 0 22.675 0z"/></svg>
-          </span>
+        <a class="contact-row" href="https://www.facebook.com/mbaraalafi" target="_blank" rel="noopener">
+          <b data-i18n="contact_tile_facebook">Facebook</b>
+          <span class="contact-value">mbaraalafi</span>
+          <span class="contact-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M22.675 0h-21.35C.595 0 0 .592 0 1.326v21.348C0 23.408.595 24 1.325 24h11.495v-9.294H9.692v-3.622h3.128V8.413c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.763v2.313h3.587l-.467 3.622h-3.12V24h6.116C23.408 24 24 23.408 24 22.674V1.326C24 .592 23.408 0 22.675 0z"/></svg></span>
         </a>
-        <div class="contact-tile tile-location is-static">
-          <span class="contact-tile-text">
-            <b data-i18n="contact_tile_location">Location</b>
-            <span data-i18n="contact_tile_location_value">Paris, France</span>
-            <span class="tile-status">
-              <i class="status-dot" id="statusDot"></i>
-              <span id="statusLabel">Available now</span>
-              <span class="tile-status-sep">·</span>
-              <span id="parisClock">--:--</span>
-            </span>
-          </span>
-          <span class="contact-tile-icon badge-location">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
-          </span>
+        <div class="contact-row">
+          <b data-i18n="contact_tile_location">Location</b>
+          <span class="contact-value"><span data-i18n="contact_tile_location_value">Paris, France</span>
+            <span class="contact-status"><i class="status-dot" id="statusDot"></i><span id="statusLabel" data-i18n="status_on">Available now</span> <bdi id="parisClock">--:--</bdi></span></span>
+          <span class="contact-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
         </div>
       </div>
-
     </div>
   </div>
 </section>
 
-<script>
-(function(){
-  // Cursor-aware glow on the compose card (subtle spotlight that follows the mouse)
-  var composeCard = document.getElementById('composeCard');
-  if (composeCard) {
-    composeCard.addEventListener('mousemove', function(e){
-      var r = composeCard.getBoundingClientRect();
-      composeCard.style.setProperty('--mx', ((e.clientX - r.left) / r.width * 100) + '%');
-      composeCard.style.setProperty('--my', ((e.clientY - r.top) / r.height * 100) + '%');
-    });
-  }
-
-  // Live Paris time + simple office-hours availability indicator
-  var clockEl = document.getElementById('parisClock');
-  var dotEl = document.getElementById('statusDot');
-  var labelEl = document.getElementById('statusLabel');
-  function tickClock(){
-    try {
-      var parts = new Intl.DateTimeFormat('en-GB', {
-        timeZone: 'Europe/Paris', hour: '2-digit', minute: '2-digit', hour12: false, weekday: 'short'
-      }).formatToParts(new Date());
-      var get = function(t){ var p = parts.find(function(x){ return x.type === t; }); return p ? p.value : ''; };
-      var hour = parseInt(get('hour'), 10);
-      var minute = get('minute');
-      var weekday = get('weekday');
-      var isWeekday = ['Sat','Sun'].indexOf(weekday) === -1;
-      var available = isWeekday && hour >= 9 && hour < 19;
-      if (clockEl) clockEl.textContent = (hour < 10 ? '0'+hour : hour) + ':' + minute + ' CET';
-      if (dotEl) dotEl.classList.toggle('is-on', available);
-      if (labelEl) labelEl.textContent = available ? 'Available now' : 'Replies within 1 day';
-    } catch (e) { /* Intl / timezone not supported — leave placeholders */ }
-  }
-  tickClock();
-  setInterval(tickClock, 30000);
-
-  // Cursor-follow glow on tiles
-  document.querySelectorAll('.contact-tile').forEach(function(tile){
-    tile.addEventListener('mousemove', function(e){
-      var r = tile.getBoundingClientRect();
-      tile.style.setProperty('--mx', ((e.clientX - r.left) / r.width * 100) + '%');
-      tile.style.setProperty('--my', ((e.clientY - r.top) / r.height * 100) + '%');
-    });
-  });
-})();
-</script>
-
-<footer class="site-footer">
+<footer class="site-footer panel">
   <div class="container">
     <div class="footer-grid">
       <div>
-        <div class="brand" style="margin-bottom:14px;">
-          <img src="assets/logo-circle.png" alt="MBL" style="width:38px;height:38px;">
-          <span class="brand-text"><b style="color:#fff;" data-i18n="brand_name">Baraa Lafi</b></span>
+        <div class="brand">
+          <img src="assets/logo-circle.png" alt="MBL">
+          <span class="brand-text"><b data-i18n="brand_name">Baraa Lafi</b></span>
         </div>
-        <p data-i18n="hero_lead" style="max-width:38ch;">Young economics researcher, currently studying at the Paris School of Economics. My work focuses on economic growth, institutions and development.</p>
+        <p data-i18n="hero_lead">Master's student at the Paris School of Economics, interested in monetary–fiscal interaction, sovereign risk and public finances in the euro area.</p>
       </div>
       <div>
         <h4 data-i18n="footer_quick">Quick links</h4>
@@ -205,7 +125,7 @@
         <h4 data-i18n="footer_contact">Contact</h4>
         <a href="mailto:baraa@baraalafi.com">baraa@baraalafi.com</a>
         <a href="contact.html" data-i18n="nav_contact">Contact</a>
-        <div class="socials" style="margin-top:12px;">
+        <div class="socials">
           <a href="https://www.researchgate.net/profile/Baraa-Lafi?ev=hdr_xprf" target="_blank" rel="noopener" aria-label="ResearchGate">R</a>
           <a href="https://www.linkedin.com/in/baraa-lafi-/?skipRedirect=true" target="_blank" rel="noopener" aria-label="LinkedIn">in</a>
           <a href="https://x.com/baraa_lafi_" target="_blank" rel="noopener" aria-label="X">X</a>
@@ -220,6 +140,6 @@
   </div>
 </footer>
 <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
-<script src="app.js"></script>
+<script src="app.js?v=202612232200"></script>
 </body>
 </html>

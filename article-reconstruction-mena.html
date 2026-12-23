@@ -5,7 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Reconstruction in the Middle East: A comparison between regional contributions - Baraa Lafi</title>
 <meta name="description" content="After every war... who rebuilds what wars destroy in the Middle East?">
-<link rel="stylesheet" href="style.css?v=202607230638">
+<script src="i18n.js?v=202612232200"></script>
+<script src="prefs.js?v=202612232200"></script>
+<link rel="preload" href="assets/fonts/ibm-plex-sans-arabic-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/ibm-plex-sans-arabic-500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=202612232200">
 <link rel="icon" href="assets/logo-circle.png">
 
 <!-- Open Graph / social share preview -->
@@ -39,6 +43,7 @@
       <a href="teaching.html" data-i18n="nav_teaching">Teaching</a>
       <a href="cv.html" data-i18n="nav_cv">CV</a>
       <a href="contact.html" data-i18n="nav_contact">Contact</a>
+      <span class="nav-ink" aria-hidden="true"></span>
     </nav>
     <div class="nav-tools">
       <div class="lang-switch">
@@ -46,29 +51,25 @@
         <button data-lang="ar">AR</button>
       </div>
       <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
-        <svg id="theme-icon" viewBox="0 0 24 24" fill="none"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" stroke-width="2" stroke-linejoin="round"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
       </button>
       <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
     </div>
   </div>
 </header>
 
-<div class="article-hero container reveal d1">
-  <img src="assets/articles/reconstruction-mena-cover.jpg" alt="Reconstruction in the Middle East: A comparison between regional contributions" loading="lazy">
-</div>
-
-<div class="page-header container reveal d2">
+<div class="page-header container">
   <a href="articles.html" class="back-to-list">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
     <span data-i18n="nav_articles">Writings</span>
   </a>
-  <div class="pub-meta-row" style="margin-bottom:10px;">
-    <span class="tag" data-i18n="art7_date" style="margin-bottom:0;">September 2025</span>
-    <span class="badge badge-politique"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V9M10 21V9M14 21V9M19 21V9"/><path d="M2 9l10-6 10 6"/></svg><span data-i18n="topic_politique">Politics</span></span>
+  <div class="pub-meta-row">
+    <span class="tag" data-i18n="art7_date">September 2025</span>
+    <span class="badge badge-politique"><span data-i18n="topic_politique">Politics</span></span>
   </div>
-  <h1 data-i18n="art7_title" style="line-height:1.5;">Reconstruction in the Middle East: A comparison between regional contributions</h1>
+  <h1 data-i18n="art7_title">Reconstruction in the Middle East: A comparison between regional contributions</h1>
   <p class="article-lede" data-i18n="art7_lede">After every war... who rebuilds what wars destroy in the Middle East?</p>
-  <div class="accent-underline"></div>
 
   <div class="share-bar">
     <span class="share-label" data-i18n="share_label">Share:</span>
@@ -88,9 +89,11 @@
   </div>
 </div>
 
+<div class="article-hero container">
+  <img src="assets/articles/reconstruction-mena-cover.jpg" alt="Reconstruction in the Middle East: A comparison between regional contributions">
+</div>
 
-
-<section style="padding-top:0;">
+<section>
   <div class="container">
     <article class="article-body" data-lang-block="en" lang="en" dir="ltr">
 
@@ -157,72 +160,8 @@
 
     </article>
 
-    <article class="article-body" data-lang-block="ar" lang="ar" dir="rtl">
-
-      <p>لا تنتهي الحروب بمجرد وقف إطلاق النار، ففي كثير من الأحيان تبدأ بعدها المرحلة الأكثر كلفة، وهي إعادة بناء ما دمرته سنوات الصراع. ويكفي النظر إلى الحالة السورية لفهم حجم هذا التحدي، إذ قدّر البنك الدولي في تقريره <em>Syria Physical Damage and Reconstruction Assessment (2011-2024)</em> أن كلفة إعادة إعمار الأصول المادية المتضررة تتراوح بين <strong>140 و345 مليار دولار</strong>، مع تقدير مرجح يبلغ <strong>216 مليار دولار</strong>، أي ما يعادل نحو عشرة أضعاف الناتج المحلي الإجمالي السوري لعام 2024.</p>
-
-      <p>وعندما تكون كلفة إعادة الإعمار بهذا الحجم، فإنها تتجاوز قدرات معظم الدول المنهكة الخارجة من النزاعات، التي تكون اقتصاداتها منهارة، وإيراداتها الضريبية منعدمة، وبنيتها المالية ضعيفة. لذلك تصبح المساعدات الخارجية، والمنح، والاستثمارات، والتمويل الدولي عناصر حاسمة في إعادة بناء المدن، وإعادة تشغيل الاقتصاد، واستعادة الخدمات الأساسية.</p>
-
-      <p>وهنا يبرز سؤال يستحق التوقف عنده: <strong>من الذي موّل إعادة إعمار الدول العربية بعد الحروب؟</strong> فمن خلال مراجعة أبرز النزاعات في لبنان، وغزة، والعراق، وسوريا، يظهر اختلاف واضح في طبيعة الدور الذي لعبته القوى الإقليمية. فبينما اتجهت دول الخليج، بدرجات متفاوتة، إلى تمويل إعادة الإعمار والاستثمار في البنية التحتية ودعم التعافي الاقتصادي، ركزت إيران بصورة أساسية على تقديم الدعم العسكري والسياسي لحلفائها، مقابل مساهمة محدودة في برامج إعادة الإعمار المدنية الرسمية.</p>
-
-      <h2>لبنان بعد حرب 2006</h2>
-      <p>أدت الحرب بين إسرائيل وحزب الله في صيف عام 2006 إلى أضرار واسعة في البنية التحتية والمساكن والمنشآت العامة، وقدّر البنك الدولي والحكومة اللبنانية قيمة الأضرار المباشرة بنحو <strong>2.8 مليار دولار</strong>، بينما قُدرت الخسائر الاقتصادية الإجمالية بحوالي <strong>5.1 مليار دولار</strong>.</p>
-      <p>ومع بدء مرحلة إعادة الإعمار، برزت الدول الخليجية بين أكبر الممولين. فقد أعلنت المملكة العربية السعودية تقديم <strong>500 مليون دولار</strong> لإعادة الإعمار، إضافة إلى <strong>وديعة بقيمة مليار دولار</strong> لدى مصرف لبنان لدعم الاستقرار المالي. كما قدمت الكويت <strong>300 مليون دولار</strong> كمنحة لإعادة الإعمار، إلى جانب <strong>وديعة بقيمة 500 مليون دولار</strong>. أما قطر، فقد موّلت إعادة إعمار عدد كبير من القرى الجنوبية، خاصة في بنت جبيل والخيام، بتكلفة قاربت <strong>300 مليون دولار</strong>، في حين ساهمت الإمارات في إعادة تأهيل البنية التحتية والمنشآت العامة من خلال مشاريع تجاوزت قيمتها <strong>50 مليون دولار</strong>.</p>
-      <p>في المقابل، ساهمت إيران في إعادة إعمار جزء من المناطق المتضررة، لكن عبر قنوات مرتبطة بحزب الله، وليس من خلال برامج إعادة الإعمار الرسمية للدولة اللبنانية. فقد موّل الدعم الإيراني مشروع <strong>"وعد"</strong> الذي أشرفت عليه مؤسسة <strong>جهاد البناء</strong> لإعادة بناء المساكن المدمرة في الضاحية الجنوبية وبعض القرى الجنوبية، واستهدف بصورة رئيسية المناطق ذات الغالبية المؤيدة لحزب الله. وبحسب تقارير متعددة، بلغت كلفة إعادة إعمار الضاحية الجنوبية نحو <strong>400 مليون دولار</strong>، موّل جزء منها من تعويضات الدولة اللبنانية، بينما موّل حزب الله، بدعم إيراني، الجزء المتبقي.</p>
-      <p>ويبرز هنا اختلاف في طبيعة التمويل أكثر من حجمه. فالمساعدات الخليجية وُجهت أساساً إلى الدولة اللبنانية، وإلى مشاريع البنية التحتية، والودائع لدى مصرف لبنان، ومؤتمرات المانحين الدولية. أما التمويل الإيراني، فتركز بصورة أساسية على إعادة إعمار المناطق المرتبطة بحزب الله عبر مؤسساته الخاصة، بالتوازي مع استمرار الدعم العسكري والمالي للحزب.</p>
-      <p>تكشف الحالة اللبنانية عن اختلاف في طبيعة مقاربة كل طرف لمرحلة ما بعد الحرب. فقد ركزت الدول الخليجية على تمويل الدولة اللبنانية، ودعم استقرارها المالي، والمساهمة في إعادة تأهيل البنية التحتية من خلال المنح والودائع والمشاريع الحكومية. وفي المقابل، ركزت إيران على إعادة إعمار المناطق المرتبطة بحزب الله عبر مؤسساته، بالتوازي مع استمرار دعمها العسكري والمالي للحزب. وبذلك، لم يكن الاختلاف في حجم الإنفاق فقط، بل أيضاً في الجهة المستفيدة منه وطبيعة الأصول التي موّلها.</p>
-
-      <h2>غزة... أكبر الممولين لإعادة الإعمار</h2>
-      <p>شهد قطاع غزة عدة حروب خلال العقدين الماضيين، وأعقبت كل جولة قتال مؤتمرات دولية لحشد التمويل اللازم لإعادة الإعمار. وفي معظم هذه المؤتمرات، كانت الدول الخليجية من بين أكبر المساهمين.</p>
-      <p>ففي <strong>المؤتمر الدولي لدعم الاقتصاد الفلسطيني وإعادة إعمار غزة</strong> الذي عُقد في شرم الشيخ عام 2009 عقب حرب 2008-2009، بلغت التعهدات الدولية نحو <strong>4.48 مليار دولار</strong>. وأعلنت المملكة العربية السعودية تقديم <strong>مليار دولار</strong>، وهو أكبر تعهد منفرد في المؤتمر، بينما أعلنت قطر تقديم <strong>250 مليون دولار</strong>، والإمارات العربية المتحدة <strong>174 مليون دولار</strong>.</p>
-      <p>وتكرر المشهد بعد حرب عام 2014. ففي <strong>مؤتمر القاهرة لإعادة إعمار غزة</strong>، بلغت التعهدات الدولية حوالي <strong>5.4 مليار دولار</strong>، خُصص نحو نصفها لإعادة إعمار القطاع. وأعلنت قطر مساهمة بقيمة <strong>مليار دولار</strong>، كما أعلنت الإمارات والكويت تقديم <strong>200 مليون دولار لكل منهما</strong>، في حين تعهدت دول عربية ودولية أخرى بمبالغ إضافية لإعادة بناء المساكن والبنية التحتية والخدمات الأساسية.</p>
-      <p>في المقابل، واصلت إيران تقديم الدعم المالي والعسكري لفصائل المقاومة الفلسطينية، ولا سيما حركتي حماس والجهاد الإسلامي، وهو دعم ركز بصورة أساسية على القدرات العسكرية. إلا أنها لم تكن من كبار الممولين لمؤتمرات إعادة إعمار غزة، ولم يبرز لها دور مماثل في تمويل برامج إعادة الإعمار المدنية التي نُفذت عبر السلطة الفلسطينية أو الأمم المتحدة أو المؤسسات المالية الدولية.</p>
-
-      <h2>العراق بعد هزيمة تنظيم داعش</h2>
-      <p>بعد استعادة العراق لمعظم أراضيه من تنظيم داعش، قدّرت الحكومة العراقية كلفة إعادة إعمار المناطق المتضررة بنحو <strong>88.2 مليار دولار</strong>، منها أكثر من <strong>45 مليار دولار</strong> لإعادة بناء البنية التحتية والقطاعات الإنتاجية. واستجابة لذلك، استضافت الكويت في فبراير/شباط 2018 <strong>المؤتمر الدولي لإعادة إعمار العراق</strong>، برعاية مشتركة من الحكومة العراقية، والأمم المتحدة، والبنك الدولي، والاتحاد الأوروبي.</p>
-      <p>وخلال المؤتمر، تعهدت الدول والمؤسسات المشاركة بحوالي <strong>30 مليار دولار</strong> في شكل قروض واستثمارات وضمانات تمويل. وكانت الدول الخليجية من أبرز المساهمين، إذ أعلنت المملكة العربية السعودية تخصيص <strong>مليار دولار</strong> لمشاريع إعادة الإعمار، إضافة إلى <strong>500 مليون دولار</strong> لتمويل الصادرات السعودية إلى العراق. كما أعلنت الكويت تقديم <strong>ملياري دولار</strong>، بواقع مليار دولار قروض ومليار دولار استثمارات، في حين أعلنت الإمارات العربية المتحدة <strong>500 مليون دولار</strong>، وأعلنت قطر استثمارات وقروضاً بقيمة <strong>مليار دولار</strong>.</p>
-      <p>وفي المقابل، ورغم النفوذ السياسي والعسكري الواسع الذي اكتسبته إيران في العراق بعد عام 2003، ولا سيما من خلال دعم عدد من الفصائل المسلحة، لم تكن من أبرز المساهمين في مؤتمر الكويت لإعادة الإعمار، ولم تعلن عن برامج تمويل مماثلة لإعادة بناء البنية التحتية أو المدن المتضررة من الحرب. وتركز حضورها بدرجة أكبر على العلاقات الأمنية، والتجارية، ودعم القوى السياسية والعسكرية المتحالفة معها.</p>
-
-      <h2>سوريا... من الحرب إلى إعادة الإعمار</h2>
-      <p>تمثل سوريا أوضح مثال على اختلاف المقاربتين. فمنذ اندلاع الحرب عام 2011، أنفقت إيران موارد ضخمة لدعم نظام بشار الأسد، عبر خطوط ائتمان، وتمويل العمليات العسكرية، ودعم الحرس الثوري والميليشيات المتحالفة معه. ورغم اختلاف التقديرات، تشير دراسات صادرة عن مراكز أبحاث دولية إلى أن هذا الدعم بلغ عشرات المليارات من الدولارات على مدى سنوات الحرب.</p>
-      <p>في المقابل، خلّفت الحرب دماراً غير مسبوق. فقد قدّر البنك الدولي في تقريره <em>Syria Physical Damage and Reconstruction Assessment (2011-2024)</em> أن كلفة إعادة إعمار الأصول المادية المتضررة تتراوح بين <strong>140 و345 مليار دولار</strong>، مع تقدير مرجح يبلغ <strong>216 مليار دولار</strong>، أي ما يعادل نحو عشرة أضعاف الناتج المحلي الإجمالي السوري لعام 2024.</p>
-      <p>ومع الانتقال إلى مرحلة التعافي، بدأت طبيعة الدور الإقليمي تتغير. ففي عام 2025، تكفلت المملكة العربية السعودية ودولة قطر بسداد متأخرات سوريا لدى البنك الدولي، والبالغة نحو <strong>15.5 مليون دولار</strong>، وهو ما أعاد أهلية سوريا للحصول على تمويل المؤسسة الدولية بعد انقطاع دام أكثر من أربعة عشر عاماً، وفتح الباب أمام تمويل مشاريع إعادة الإعمار والإصلاح المؤسسي.</p>
-      <p>كما موّلت قطر، عبر <strong>صندوق قطر للتنمية</strong> وبالتعاون مع برنامج الأمم المتحدة الإنمائي، مبادرة بقيمة <strong>63.75 مليون دولار</strong> لتزويد محطات الكهرباء السورية بالغاز الطبيعي، بما يسمح بإنتاج نحو <strong>400 ميغاواط</strong> إضافية يومياً وتحسين إمدادات الكهرباء في عدد من المحافظات.</p>
-      <p>وبالتوازي مع ذلك، بدأت الاستثمارات الخليجية تعود إلى السوق السورية. ففي عام 2026، مُنحت مجموعة <strong>زين الكويتية</strong> رخصة تشغيل مشغل اتصالات جديد لمدة عشرين عاماً، باستثمارات مباشرة وغير مباشرة يُتوقع أن تتجاوز <strong>1.5 مليار دولار</strong> خلال السنوات السبع الأولى. كما أعلنت <strong>STC السعودية</strong> تنفيذ مشروع <strong>Silk Link</strong> للبنية التحتية الرقمية بالشراكة مع الصندوق السيادي السوري، باستثمارات تبلغ <strong>3 مليارات ريال سعودي</strong>، بهدف تحديث شبكة الألياف البصرية وربط سوريا إقليمياً ودولياً.</p>
-      <p>وبغض النظر عن الدوافع السياسية والاقتصادية لكل طرف، فإن المقارنة تكشف اختلافاً واضحاً في طبيعة الإنفاق. فخلال سنوات الحرب، خُصص جانب كبير من الموارد الإيرانية لدعم النظام السوري والميليشيات المتحالفة معه، بينما تركزت المبادرات الخليجية بعد الحرب على تمويل التعافي الاقتصادي، وإعادة تأهيل البنية التحتية، وجذب الاستثمارات، وإعادة دمج سوريا في الاقتصاد الإقليمي والدولي.</p>
-
-      <div class="article-chart-card">
-        <h4>تطور مجموع التعهدات الخليجية لإعادة الإعمار حسب النزاع، 2006–2018</h4>
-        <p class="chart-sub">مجموع تعهدات السعودية والكويت وقطر والإمارات لكل نزاع، بمليار دولار</p>
-        <div class="chart-svg-wrap" data-chart="gulf-evolution"></div>
-        <p class="chart-source">حساب الكاتب، بجمع التعهدات القطرية الواردة لكل نزاع في هذا المقال (المنح والودائع/القروض مجتمعة). المصادر الأساسية: البنك الدولي، "تقييم الأثر الاقتصادي لحرب يوليو 2006 على لبنان" (2007)؛ الأمم المتحدة، "المؤتمر الدولي لدعم الاقتصاد الفلسطيني وإعادة إعمار غزة" (2009) و"مؤتمر القاهرة لإعادة إعمار غزة" (2014)؛ حكومة الكويت، "المؤتمر الدولي لإعادة إعمار العراق" (2018).</p>
-      </div>
-
-      <div class="article-chart-card">
-        <h4>حاجيات إعادة الإعمار مقابل التمويل المعبأ حتى الآن — العراق وسوريا</h4>
-        <p class="chart-sub">بمليار دولار؛ رقم سوريا يعكس التمويل المعبأ من خلال المبادرات المذكورة في هذا المقال، وليس حصرا شاملا</p>
-        <div class="chart-svg-wrap" data-chart="needs-gap"></div>
-        <p class="chart-source">العراق: تقدير الحكومة العراقية للكلفة (88.2 مليار دولار) مقابل التعهدات في مؤتمر الكويت الدولي لإعادة إعمار العراق 2018 (30 مليار دولار). سوريا: التقدير المرجح للبنك الدولي في تقرير "Syria Physical Damage and Reconstruction Assessment (2011-2024)" (216 مليار دولار) مقابل مجموع ما ورد في هذا المقال من تمويل معبأ حتى الآن — تكفل السعودية وقطر بسداد متأخرات سوريا لدى البنك الدولي (15.5 مليون دولار)، ومبادرة صندوق قطر للتنمية للطاقة (63.75 مليون دولار)، واستثمارات مجموعة زين المتوقعة (حتى 1.5 مليار دولار)، ومشروع STC السعودية Silk Link بقيمة 3 مليارات ريال سعودي (نحو 0.8 مليار دولار). وهذا بالضرورة رصد جزئي، لا حصر رسمي شامل لكل تمويل إعادة الإعمار حتى تاريخه.</p>
-      </div>
-
-      <div class="article-chart-card">
-        <h4>مجموع التعهدات الخليجية التراكمي لإعادة الإعمار حسب الدولة، عبر النزاعات الأربعة</h4>
-        <p class="chart-sub">مجموع التعهدات للبنان (2006) وغزة (2009 و2014) والعراق (2018)، بمليار دولار</p>
-        <div class="chart-svg-wrap" data-chart="gulf-country-totals"></div>
-        <p class="chart-source">حساب الكاتب، بجمع تعهدات كل دولة عبر النزاعات الأربعة المذكورة في هذا المقال، من المصادر نفسها المعتمدة في الرسم البياني أعلاه. لا يشمل استثمارات سوريا الأحدث والمستمرة، التي لا يمكن مقارنتها بعد من حيث الحجم أو البنية.</p>
-      </div>
-
-      <h2>خاتمة</h2>
-      <p>لا توجد دولة تقدم مساعداتها الخارجية بمعزل عن مصالحها الإستراتيجية، سواء كانت دول الخليج أو إيران أو غيرهما. فالمساعدات والاستثمارات، كما الدعم العسكري، تبقى أدوات لتحقيق النفوذ وتعزيز المصالح الوطنية.</p>
-      <p>لكن عند تقييم حصيلة هذه السياسات، يبقى السؤال الأهم: <strong>ماذا ترك هذا النفوذ على أرض الواقع بعد انتهاء الحرب؟</strong></p>
-      <p>فالمدارس، والمستشفيات، ومحطات الكهرباء، وشبكات المياه، والطرق، والموانئ، ومشاريع الاتصالات، كلها أصول ترفع القدرة الإنتاجية للاقتصاد، وتوفر فرص عمل، وتحسن مستوى معيشة السكان لسنوات طويلة. أما الدعم العسكري، مهما كانت أهدافه السياسية أو الأمنية، فلا يعوض غياب التنمية، ولا يعيد بناء مدينة مدمرة أو شبكة كهرباء منهارة.</p>
-      <p>ومن خلال حالات لبنان، وغزة، والعراق، وسوريا، يظهر نمط متكرر: فقد اتجهت الدول الخليجية، بدرجات متفاوتة، إلى تمويل إعادة الإعمار والاستثمار في البنية التحتية ودعم التعافي الاقتصادي، بينما ركزت إيران بصورة أكبر على دعم حلفائها العسكريين والسياسيين. وقد يختلف تقييم هذا النهج من زاوية سياسية، لكن من زاوية اقتصادية يبقى المعيار أكثر بساطة: <strong>النفوذ لا يُقاس فقط بمن كسب الحرب، بل أيضاً بمن ساهم في إعادة بناء السلام.</strong></p>
-
-    </article>
-
     <div class="article-refs">
       <h2 style="margin-top:0;" data-lang-block="en">References</h2>
-      <h2 style="margin-top:0;" data-lang-block="ar" dir="rtl">المراجع</h2>
             <ol dir="ltr">
         <li id="ref-wb-syria"><strong>World Bank.</strong> <em>Syria Physical Damage and Reconstruction Assessment (2011–2024).</em> 2025.</li>
         <li id="ref-wb-lebanon"><strong>World Bank.</strong> <em>Lebanon Economic Impact Assessment of the July 2006 War.</em> 2007.</li>
@@ -239,15 +178,15 @@
   </div>
 </section>
 
-<footer class="site-footer">
+<footer class="site-footer panel">
   <div class="container">
     <div class="footer-grid">
       <div>
-        <div class="brand" style="margin-bottom:14px;">
-          <img src="assets/logo-circle.png" alt="MBL" style="width:38px;height:38px;">
-          <span class="brand-text"><b style="color:#fff;" data-i18n="brand_name">Baraa Lafi</b></span>
+        <div class="brand">
+          <img src="assets/logo-circle.png" alt="MBL">
+          <span class="brand-text"><b data-i18n="brand_name">Baraa Lafi</b></span>
         </div>
-        <p data-i18n="hero_lead" style="max-width:38ch;">Young economics researcher, currently studying at the Paris School of Economics. My work focuses on economic growth, institutions and development.</p>
+        <p data-i18n="hero_lead">Master's student at the Paris School of Economics, interested in monetary–fiscal interaction, sovereign risk and public finances in the euro area.</p>
       </div>
       <div>
         <h4 data-i18n="footer_quick">Quick links</h4>
@@ -261,7 +200,7 @@
         <h4 data-i18n="footer_contact">Contact</h4>
         <a href="mailto:baraa@baraalafi.com">baraa@baraalafi.com</a>
         <a href="contact.html" data-i18n="nav_contact">Contact</a>
-        <div class="socials" style="margin-top:12px;">
+        <div class="socials">
           <a href="https://www.researchgate.net/profile/Baraa-Lafi?ev=hdr_xprf" target="_blank" rel="noopener" aria-label="ResearchGate">R</a>
           <a href="https://www.linkedin.com/in/baraa-lafi-/?skipRedirect=true" target="_blank" rel="noopener" aria-label="LinkedIn">in</a>
           <a href="https://x.com/baraa_lafi_" target="_blank" rel="noopener" aria-label="X">X</a>
@@ -276,7 +215,7 @@
   </div>
 </footer>
 <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
-<script src="app.js"></script>
+<script src="app.js?v=202612232200"></script>
 <script>
 /* Three dynamically-rendered SVG charts synthesizing the reconstruction-funding
    figures discussed in this article. All values are the author's own totals,
@@ -423,77 +362,5 @@
 })();
 </script>
 
-<script>
-/* Self-contained language-block toggle.
-   This does NOT depend on app.js's internals — it only watches the <html lang="">
-   attribute, which every version of app.js has always set on language switch.
-   That way this page keeps translating correctly even if an older cached
-   app.js (without the newer share/translation helpers) is being served. */
-(function () {
-  function toggleLangBlocks() {
-    var lang = (document.documentElement.getAttribute('lang') || 'en').trim();
-    if (['en', 'ar'].indexOf(lang) === -1) lang = 'en';
-    document.querySelectorAll('[data-lang-block]').forEach(function (el) {
-      el.style.display = (el.getAttribute('data-lang-block') === lang) ? 'block' : 'none';
-    });
-  }
-  toggleLangBlocks();
-  if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', toggleLangBlocks);
-  }
-  new MutationObserver(toggleLangBlocks).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
-})();
-
-/* Self-contained share bar (copy link / Facebook / Gmail).
-   Also independent of app.js, for the same staleness-proofing reason. */
-(function () {
-  function init() {
-    var fb = document.getElementById('share-fb');
-    if (fb) fb.href = 'https://www.facebook.com/sharer/sharer.php?u=' + encodeURIComponent(window.location.href);
-
-    var xShare = document.getElementById('share-x');
-    if (xShare) xShare.href = 'https://twitter.com/intent/tweet?url=' + encodeURIComponent(window.location.href) + '&text=' + encodeURIComponent(document.title);
-
-    var gmail = document.getElementById('share-gmail');
-    if (gmail) {
-      gmail.href = 'https://mail.google.com/mail/?view=cm&fs=1&su=' + encodeURIComponent(document.title) +
-        '&body=' + encodeURIComponent(document.title + '\n' + window.location.href);
-    }
-
-    var copyBtn = document.getElementById('share-copy');
-    var copiedMsg = document.getElementById('share-copied-msg');
-    if (copyBtn && !copyBtn.dataset.shareBound) {
-      copyBtn.dataset.shareBound = '1';
-      copyBtn.addEventListener('click', function () {
-        function done() {
-          if (copiedMsg) {
-            copiedMsg.hidden = false;
-            clearTimeout(copyBtn._t);
-            copyBtn._t = setTimeout(function () { copiedMsg.hidden = true; }, 2500);
-          }
-        }
-        if (navigator.clipboard && navigator.clipboard.writeText) {
-          navigator.clipboard.writeText(window.location.href).then(done).catch(done);
-        } else {
-          var tmp = document.createElement('input');
-          tmp.value = window.location.href;
-          document.body.appendChild(tmp);
-          tmp.select();
-          try { document.execCommand('copy'); } catch (e) {}
-          document.body.removeChild(tmp);
-          done();
-        }
-      });
-    }
-  }
-  if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', init);
-  } else {
-    init();
-  }
-  // Re-sync the Gmail link if the page title changes later (e.g. once app.js translates it).
-  new MutationObserver(init).observe(document.querySelector('title'), { childList: true });
-})();
-</script>
 </body>
 </html>

@@ -5,7 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Between Forecast and Execution: How Reliable Are Government Budget Forecasts? - Baraa Lafi</title>
 <meta name="description" content="Twelve years of planned vs. actual budgets (2014–2025): what forecast errors reveal about fiscal credibility, policy and execution.">
-<link rel="stylesheet" href="style.css?v=202608010900">
+<script src="i18n.js?v=202612232200"></script>
+<script src="prefs.js?v=202612232200"></script>
+<link rel="preload" href="assets/fonts/ibm-plex-sans-arabic-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/ibm-plex-sans-arabic-500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=202612232200">
 <link rel="icon" href="assets/logo-circle.png">
 
 <!-- Open Graph / social share preview -->
@@ -25,7 +29,7 @@
 <style>
 /* Controls for the interactive figures on this page */
 .fe-controls { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 12px; }
-.fe-chip { font: inherit; font-size: 12px; font-weight: 600; line-height: 1.2; padding: 6px 11px; border-radius: 999px;
+.fe-chip { font: inherit; font-size: 12px; font-weight: 600; line-height: 1.2; padding: 6px 11px; border-radius: 8px;
   border: 1px solid var(--border); background: transparent; color: var(--text-muted); cursor: pointer; transition: background .12s ease, color .12s ease; }
 .fe-chip:hover { color: var(--text); border-color: var(--text-muted); }
 .fe-chip.active { background: var(--navy-700); border-color: var(--navy-700); color: #fff; }
@@ -51,11 +55,12 @@ html[data-theme="dark"] .fe-chip.active { background: var(--gold); border-color:
       <a href="index.html" data-i18n-aria="nav_home" aria-label="Home">
         <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v9a1 1 0 0 0 1 1H9a1 1 0 0 0 1-1v-4a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v4a1 1 0 0 0 1 1h2.5a1 1 0 0 0 1-1v-9"/></svg>
       </a>
-      <a href="publications.html" data-i18n="nav_publications">Publications</a>
-      <a href="articles.html" data-i18n="nav_articles" class="active">Articles</a>
+      <a href="publications.html" data-i18n="nav_publications">Research</a>
+      <a href="articles.html" data-i18n="nav_articles" class="active">Writings</a>
       <a href="teaching.html" data-i18n="nav_teaching">Teaching</a>
       <a href="cv.html" data-i18n="nav_cv">CV</a>
       <a href="contact.html" data-i18n="nav_contact">Contact</a>
+      <span class="nav-ink" aria-hidden="true"></span>
     </nav>
     <div class="nav-tools">
       <div class="lang-switch">
@@ -63,29 +68,25 @@ html[data-theme="dark"] .fe-chip.active { background: var(--gold); border-color:
         <button data-lang="ar">AR</button>
       </div>
       <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
-        <svg id="theme-icon" viewBox="0 0 24 24" fill="none"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" stroke-width="2" stroke-linejoin="round"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
       </button>
       <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
     </div>
   </div>
 </header>
 
-<div class="article-hero container reveal d1">
-  <img src="assets/articles/article-tunisia-finance-error.jpg" alt="Between Forecast and Execution: How Reliable Are Government Budget Forecasts?" loading="lazy">
-</div>
-
-<div class="page-header container reveal d2">
+<div class="page-header container">
   <a href="articles.html" class="back-to-list">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
-    <span data-i18n="nav_articles">Articles</span>
+    <span data-i18n="nav_articles">Writings</span>
   </a>
-  <div class="pub-meta-row" style="margin-bottom:10px;">
-    <span class="tag" data-i18n="art16_date" style="margin-bottom:0;">October 2026</span>
-    <span class="badge badge-eco"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M17 7h4v4"/></svg><span data-i18n="topic_eco">Economics</span></span>
+  <div class="pub-meta-row">
+    <span class="tag" data-i18n="art16_date">October 2026</span>
+    <span class="badge badge-eco"><span data-i18n="topic_eco">Economy</span></span>
   </div>
   <h1>Between Forecast and Execution: How Reliable Are Government Budget Forecasts?</h1>
   <p class="article-lede">Twelve years of planned vs. actual budgets (2014–2025): what forecast errors reveal about fiscal credibility, policy and execution.</p>
-  <div class="accent-underline"></div>
 
   <div class="share-bar">
     <span class="share-label" data-i18n="share_label">Share:</span>
@@ -105,9 +106,11 @@ html[data-theme="dark"] .fe-chip.active { background: var(--gold); border-color:
   </div>
 </div>
 
+<div class="article-hero container">
+  <img src="assets/articles/article-tunisia-finance-error.jpg" alt="Between Forecast and Execution: How Reliable Are Government Budget Forecasts?">
+</div>
 
-
-<section style="padding-top:0;">
+<section>
   <div class="container">
     <article class="article-body" data-lang-block="en" lang="en" dir="ltr">
 
@@ -206,121 +209,24 @@ html[data-theme="dark"] .fe-chip.active { background: var(--gold); border-color:
       <p>Read against recent IMF studies of forecast errors and budget credibility, the results for Tunisia look closer to a problem in executing some budget components and in the financing mix than to a general inaccuracy across all forecasts. This literature indicates that narrowing these gaps requires more realistic forecasts, stronger forecasting and monitoring capacity within the administration, better management of spending and liquidity, and a regularly published assessment of the difference between what was planned and what was achieved. Such an assessment would also help explain what is due to economic shocks and what is due to policy choices or implementation problems.</p>
     </article>
 
-    <article class="article-body" data-lang-block="ar" lang="ar" dir="rtl">
-
-      <p>في نهاية كل سنة، تتجه الأنظار إلى قوانين الميزانية باعتبارها من أهم الوثائق التي تعكس توجهات الدولة خلال السنة الموالية، سواء من حيث المداخيل المنتظرة أو النفقات المبرمجة أو حاجيات التمويل. وفي تونس، تكتسب هذه الوثيقة أهمية أكبر في ظل أزمة متواصلة في المالية العمومية ترتبط بجملة من الاختلالات الهيكلية التي تراكمت على مدى سنوات.</p>
-
-      <p>في المقابل، يبدو من الصعب في الوضع الحالي توقع أن تنخرط الدولة في إصلاحات هيكلية واسعة أصبحت اليوم ضرورية، مثل مراجعة منظومة الدعم، وفتح ملف المؤسسات العمومية، وإعادة النظر في حجم الوظيفة العمومية وكلفتها، وذلك لأسباب اقتصادية واجتماعية وسياسية تجعل كلفة هذه الإصلاحات مرتفعة وتطبيقها معقدا.</p>
-
-      <p>وقد تناولنا في مقالات سابقة جزءا من هذه المشاكل، سواء ما يتعلق بالدعم أو المؤسسات العمومية أو اختلالات المالية العمومية. لكن هذا المقال يناقش زاوية مختلفة ويحاول تقييم مدى قدرة الدولة على توقع تطور ماليتها العمومية. لذلك ندرس دقة قوانين الميزانية في تونس منذ سنة 2014، من خلال مقارنة ما كان مبرمجا في بداية كل سنة بما تحقق فعليا، خاصة على مستوى المداخيل والنفقات والتمويل، مع محاولة تحديد المجالات التي كانت فيها التوقعات أكثر دقة، والفترات التي تغير فيها نسق هذه الأخطاء.</p>
-
-      <div class="article-chart-card">
-        <h4>الشكل 1. قانون المالية الأصلي والمنجز، 2014-2025</h4>
-        <p class="chart-sub">بمليارات الدنانير. اختر أحد المجاميع ثم مرّر المؤشر فوق السنة أو اضغط عليها. الأخضر: مداخيل أعلى من قانون المالية، أو نفقات وعجز واقتراض ودين أقل منه. الأحمر: العكس.</p>
-        <div class="fe-controls"></div>
-        <p class="fe-kpi"></p>
-        <div class="chart-svg-wrap" data-chart="fe-overview"></div>
-        <p class="chart-source">الفجوة = (المنجز − قانون المالية الأصلي) / قانون المالية الأصلي. نتائج سنة 2025 قد تكون مؤقتة. المصدر: وزارة المالية (قوانين المالية ونتائج تنفيذ الميزانية)؛ حسابات الكاتب.</p>
-      </div>
-
-      <h2>المداخيل</h2>
-
-      <p>عند جمع الضرائب، تبدو الفجوة محدودة نسبيا: بلغ متوسطها المطلق <strong>5.3%</strong> خلال 2014-2025. لكن هذا لا يعني أن تقدير الإيرادات ممكن دائما أو أن التوقع تحقق بالطريقة نفسها كل سنة، فقد تجاوزت الإيرادات الفعلية التقديرات في 2014 و2018 و2019 و2021 و2022، بينما جاءت دونها في سنوات أخرى. وفي 2020، خفّضت صدمة كوفيد المداخيل الجبائية بنحو 4.6 مليارات دينار عن المتوقع، وهذا مفهوم نظرا لدور الصدمات الاقتصادية في تغيير النشاط الاقتصادي وموارد الدولة.</p>
-
-      <p>وتختلف الصورة باختلاف الضريبة، فقد بلغ متوسط الفجوة المطلقة في الضريبة على الدخل نحو <strong>6.5%</strong>، مقابل <strong>16.9%</strong> في الضريبة على الشركات. فالأخيرة تتبع أرباح المؤسسات، التي تتغير مع الدورة الاقتصادية والأسعار وكلفة التمويل، كما تتأثر بقدرة الإدارة على التحصيل إضافة إلى دور التهرب الضريبي في عدم دقة التوقعات. أما الأداء على القيمة المضافة، وهو مورد أساسي، فيرتبط بحجم الاستهلاك وتركيبته وبالأسعار والامتثال الجبائي. وتغير نمط استهلاك التونسيين خلال السنوات الأخيرة قد يجعل تقديره أصعب، وهي مسألة تستحق بحثا مستقلا في أسباب هذا التحول. كما أن اختلالات التزويد ونقص بعض المواد قد تغيّر ما يباع رسميا وما يدخل ضمن القاعدة الجبائية.</p>
-
-      <div class="article-chart-card">
-        <h4>الشكل 2. المداخيل الجبائية: الانحراف عن قانون المالية الأصلي حسب نوع الضريبة</h4>
-        <p class="chart-sub">المنجز − قانون المالية الأصلي، بمليارات الدنانير. الرقم فوق كل عمود هو الانحراف الجملي. مرّر المؤشر فوق السنة أو اضغط عليها لقراءة التفاصيل.</p>
-        <div class="chart-svg-wrap" data-chart="fe-tax"></div>
-        <p class="chart-source">نتائج سنة 2025 قد تكون مؤقتة. المصدر: وزارة المالية (قوانين المالية ونتائج تنفيذ الميزانية)؛ حسابات الكاتب.</p>
-      </div>
-
-      <p>قد يخفي المجموع الجبائي القريب من التقدير اختلافا بين مكوناته: زيادة في مورد قد تعوض نقصا في مورد آخر، مع اختلاف آثار كل منهما على الأسر والشركات. أما المداخيل غير الجبائية فبلغ متوسط فجوتها المطلقة <strong>16.7%</strong>. وترتبط هذه الإيرادات بعوامل متباينة، منها أرباح المؤسسات العمومية والتحويلات والعائدات الاستثنائية؛ لذا فإن تحسن توقعها يحتاج إلى شفافية أكبر بشأن مصادرها وتوقيت تحصيلها.</p>
-
-      <h2>النفقات</h2>
-
-      <p>بلغ متوسط الفجوة المطلقة في النفقات خارج خدمة الدين <strong>4.6%</strong>، لكن هذا المتوسط يخفي مسارا له دلالة على السياسة المالية. كانت النفقات أقل من المبرمج في 2014 و2015، ثم تجاوزته مرارا بين 2017 و2022، بفارق بلغ نحو <strong>3.9 مليارات دينار في 2021</strong> و<strong>3.4 مليارات في 2022</strong>. ومنذ 2023 عادت النفقات لتكون دون التقديرات: نحو <strong>0.2 مليار</strong> في 2023، وملياري دينار في 2024، ومليار في 2025. لا يثبت هذا وحده أن التقديرات أصبحت أكثر تحفظا؛ فقد يعكس أيضا ضغطا على التنفيذ أو ضبطا للإنفاق أو تأجيلا لالتزامات. ولتقييم ذلك، يجب النظر إلى مكونات الإنفاق وما إذا كان خفضه مسّ خدمات أو استثمارات مبرمجة.</p>
-
-      <p>بلغ متوسط الفجوة في الأجور <strong>2.5%</strong>، وهو الأدنى بين بنود الإنفاق. يرتبط ذلك بأن الدولة تبرمج مسبقا جانبا كبيرا من الانتدابات والزيادات والترقيات، فتكون كتلة الأجور أوضح عند إعداد الميزانية. أما نفقات التسيير فبلغ متوسط فجوتها <strong>9.8%</strong>، وبلغت الفجوة في التدخلات العمومية <strong>18.5%</strong>. تجاوزت هذه التدخلات المبالغ المبرمجة بنسبة <strong>57% في 2021</strong> و<strong>41% في 2022</strong>. قد تتغير كلفتها مع الأسعار وحاجات الدعم خلال السنة، لكن البيانات المجمعة لا تحدد أي البرامج وراء الزيادة.</p>
-
-      <div class="article-chart-card">
-        <h4>الشكل 3. النفقات خارج خدمة الدين: الانحراف عن قانون المالية الأصلي حسب الصنف</h4>
-        <p class="chart-sub">المنجز − قانون المالية الأصلي، بمليارات الدنانير. الرقم فوق كل عمود هو الانحراف الجملي. مرّر المؤشر فوق السنة أو اضغط عليها لقراءة التفاصيل.</p>
-        <div class="chart-svg-wrap" data-chart="fe-spend"></div>
-        <p class="chart-source">نتائج سنة 2025 قد تكون مؤقتة. المصدر: وزارة المالية (قوانين المالية ونتائج تنفيذ الميزانية)؛ حسابات الكاتب.</p>
-      </div>
-
-      <p>جاءت نفقات التجهيز دون الاعتمادات في عدة سنوات، منها 2014 و2015 ثم السنوات الأخيرة. يعني ذلك أن جزءا من المشاريع التي أدرجت في الميزانية لم يتحول إلى إنفاق فعلي في السنة نفسها. وقد يرتبط التأخير بإعداد المشاريع أو إجراءاتها أو بقدرة التنفيذ، كما قد يعكس تغيير الأولويات. </p>
-
-      <h2>التمويل</h2>
-
-      <p>في التمويل، بلغ متوسط الفجوة المطلقة <strong>35.2% للعجز</strong>، و<strong>34.2% للاقتراض الخارجي</strong>، و<strong>62.9% للاقتراض الداخلي</strong>. ويتأثر العجز بما يتحقق من إيرادات وما تنفذه الدولة من نفقات، وبالقرارات التي تتخذها أثناء السنة. تجاوز العجز الفعلي التقدير في سبع سنوات من أصل اثنتي عشرة، وكانت صدمة 2020 من أبرز الأسباب الاستثنائية. لذا تكشف الفجوة مدى ابتعاد النتيجة عن الخطة، لكنها لا تحدد بمفردها مساهمة التوقعات والقرارات والصدمات.</p>
-
-      <div class="article-chart-card">
-        <h4>الشكل 4. عجز الميزانية: تقديرات قانون المالية الأصلي والمنجز</h4>
-        <p class="chart-sub">بالنسبة المئوية من الناتج المحلي الإجمالي. الرقم فوق كل سنة هو الانحراف بنقاط الناتج.</p>
-        <div class="chart-svg-wrap" data-chart="fe-deficit"></div>
-        <p class="chart-source">متوسط الانحراف: <span dir="ltr">+1.0</span> نقطة من الناتج (<span dir="ltr">+0.5</span> دون احتساب 2020)؛ العجز تجاوز التقديرات في 7 سنوات من 12. نتائج سنة 2025 قد تكون مؤقتة. المصدر: وزارة المالية (قوانين المالية ونتائج تنفيذ الميزانية)؛ حسابات الكاتب.</p>
-      </div>
-
-      <p>والأوضح هو تغير مصادر الاقتراض. منذ 2020، جاء الاقتراض الخارجي دون المبرمج بفوارق بلغت <strong><span dir="ltr">−46%</span></strong> في 2020 و<span dir="ltr">−43%</span> في 2021 و<span dir="ltr">−38%</span> في 2022، ثم <strong><span dir="ltr">−61%</span></strong> في 2023 و<span dir="ltr">−79%</span> في 2024. وفي المقابل، تجاوز الاقتراض الداخلي تقديراته في معظم هذه السنوات، وبلغ الفرق <strong><span dir="ltr">+364%</span></strong> في 2020 و<strong><span dir="ltr">+43%</span></strong> في 2022 و<span dir="ltr">+98%</span> في 2024. ويمكن فهم هذا بالنظر إلى تغير اتجاه الدولة من الاقتراض الخارجي إلى الاعتماد المتزايد على الاقتراض الداخلي، فقد اضطرت الدولة إلى الاعتماد أكثر على السوق المحلية خاصة بعد فشل المفاوضات مع صندوق النقد الدولي.</p>
-
-      <p>بقي <strong>قائم الدين العمومي</strong> قريبا نسبيا من التقديرات، بمتوسط فجوة مطلقة قدره <strong>4.2%</strong>، رغم اختلاف مصادر الاقتراض. فالرصيد النهائي قد يقترب من الرقم المبرمج مع تغيّر توقيت التمويل وكلفته ومصدره. لذلك تهم تركيبة الاقتراض عند تقييم خطة الميزانية، إلى جانب حجم الدين.</p>
-
-      <h2>تغيّر النسق</h2>
-
-      <p>بين 2014 و2019 لم تتخذ الفجوات اتجاها واحدا واضحا: ارتفعت بعض الإيرادات عن التقدير في سنة وانخفضت في التالية، وتكرر الأمر في العجز والاقتراض. وكانت النفقات الإجمالية قريبة نسبيا من المبرمج، وأقل منه في 2014 و2015. تبدو هذه الفترة أقرب إلى تفاوتات من سنة إلى أخرى، باستثناء انحرافات الضريبة على الشركات بين 2015 و2017، التي تذكّر بحساسية الإيراد لأرباح المؤسسات وللافتراضات الاقتصادية المستخدمة في إعداد الميزانية.</p>
-
-      <div class="article-chart-card">
-        <h4>الشكل 5. الانحراف بين المنجز وقانون المالية الأصلي حسب البند والسنة</h4>
-        <p class="chart-sub">بالنسبة المئوية من قانون المالية الأصلي. الأخضر: مداخيل أعلى من قانون المالية، أو نفقات وعجز واقتراض ودين أقل منه. الأحمر: العكس.</p>
-        <div class="chart-svg-wrap" data-chart="fe-heat"></div>
-        <p class="fe-readout"></p>
-        <p class="chart-source">الفجوة = (المنجز − قانون المالية الأصلي) / قانون المالية الأصلي. نتائج سنة 2025 قد تكون مؤقتة. المصدر: وزارة المالية (قوانين المالية ونتائج تنفيذ الميزانية)؛ حسابات الكاتب.</p>
-      </div>
-
-      <p>تغير النسق بداية من 2020. كانت الجائحة صدمة استثنائية، لكن بعض الفجوات استمرت بعدها: بين 2020 و2023 تجاوز العجز تقديراته مرارا، وكذلك التدخلات العمومية، خاصة في 2021 و2022. وفي الوقت نفسه، ظل الاقتراض الخارجي دون المبرمج منذ 2020، بينما زاد الاعتماد على الاقتراض الداخلي. استمرار هذا النمط يجعل السؤال أوسع من دقة التوقع: هل عكست قوانين المالية موارد تمويل يمكن التعويل عليها؟ وهل أُعيد ترتيب الإنفاق عند تعذرها؟ البيانات التي لدينا تظهر التحول، لكنها لا تكفي وحدها لتحديد وزن كل سبب.</p>
-
-      <p>منذ 2023، جاءت النفقات دون المبرمج، خصوصا الأجور والتجهيز، وكان العجز الفعلي أقل من المتوقع في 2024 و2025. بقي الدين أقل قليلا من التقدير. أما المداخيل الجبائية فجاءت دون المتوقع في 2023 و2024 و2025، واستمر الاقتراض الخارجي أقل بكثير من المبرمج. وتشير هذه النتائج إلى تقديرات أقل لبعض النفقات والعجز، فيما لم يظهر التحول نفسه في الإيرادات وظلت تركيبة التمويل صعبة التوقع. وقد تكون أرقام 2025 مؤقتة.</p>
-
-      <h2>خلاصة</h2>
-
-      <p>تظهر المقارنة أن المجاميع الجبائية والنفقات خارج خدمة الدين ورصيد الدين اقتربت نسبيا من تقديراتها، بينما اتسعت الفجوات في بعض الضرائب والتدخلات العمومية والعجز ومصادر الاقتراض. كما أن تقارب الإجمالي قد يخفي اختلافا في تركيبة الإيرادات والإنفاق. لذلك يرتبط تقييم الميزانية بمدى واقعية الموارد والاعتمادات وخطة التمويل، وبمدى وضوح تفسير الفروق عند ظهورها.</p>
-
-      <div class="article-chart-card">
-        <h4>الشكل 6. الانحرافات السنوية بين المنجز وقانون المالية الأصلي حسب البند، 2014-2025</h4>
-        <p class="chart-sub">نقطة لكل سنة، بالنسبة المئوية من قانون المالية الأصلي. البنود مرتبة من الأدق إلى الأقل دقة. اختر سنة لإبرازها في كل البنود.</p>
-        <div class="fe-controls"></div>
-        <div class="chart-svg-wrap" data-chart="fe-spread"></div>
-        <p class="chart-source">الانحرافات التي تتجاوز <span dir="ltr">±60%</span> مرسومة عند حافة الشكل، والقيمة الفعلية تظهر عند المرور فوق النقطة. الفجوة = (المنجز − قانون المالية الأصلي) / قانون المالية الأصلي. المصدر: وزارة المالية (قوانين المالية ونتائج تنفيذ الميزانية)؛ حسابات الكاتب.</p>
-      </div>
-
-      <p>السؤال العملي هو ما إذا كانت الإيرادات المتوقعة مبنية على افتراضات قابلة للفحص، وما إذا نُفذت النفقات المقررة، وما إذا كان تغير التمويل ظرفا عابرا أم نمطا متكررا. فالمجموع قد يقترب من الهدف بينما تتغير تركيبة الضرائب والإنفاق، أو تتأخر المشاريع، أو يحل الاقتراض الداخلي محل الخارجي. وهذه فروق لها آثار مختلفة على الأسر والخدمات والاستثمار وكلفة الدين.</p>
-
-      <p>يتطلب تقليص الفجوة ربط التقديرات بفرضيات معلنة عن النشاط والاستهلاك والأرباح والتحصيل، وتقديم مراجعة تفسيرية عند تغير الظروف، مع تتبع تنفيذ الاستثمار ومصادر التمويل خلال السنة. وعلى جانب السياسة، تبقى مراجعة الدعم والمؤسسات العمومية وإدارة كتلة الأجور ومكافحة التهرب الضريبي ملفات مؤثرة في قابلية الميزانية للتوقع والتنفيذ.</p>
-
-      <p>وبالاستناد إلى الدراسات الحديثة لصندوق النقد الدولي حول أخطاء التوقعات ومصداقية الميزانية، فإن النتائج الخاصة بتونس تبدو أقرب إلى مشكلة في تنفيذ بعض مكونات الميزانية وتركيبة التمويل منها إلى عدم دقة عامة في كل التوقعات. وتشير هذه الأدبيات إلى أن تقليص هذه الفجوات يتطلب توقعات أكثر واقعية، وتقوية قدرات التوقع والمتابعة داخل الإدارة، وتحسين إدارة النفقات والسيولة، ونشر تقييم دوري للفارق بين ما تمت برمجته وما تحقق فعليا، بما يسمح أيضا بتفسير ما يعود إلى الصدمات الاقتصادية وما يعود إلى خيارات السياسة أو مشاكل التنفيذ.</p>
-    </article>
-
   </div>
 </section>
 
-<footer class="site-footer">
+<footer class="site-footer panel">
   <div class="container">
     <div class="footer-grid">
       <div>
-        <div class="brand" style="margin-bottom:14px;">
-          <img src="assets/logo-circle.png" alt="MBL" style="width:38px;height:38px;">
-          <span class="brand-text"><b style="color:#fff;" data-i18n="brand_name">Baraa Lafi</b></span>
+        <div class="brand">
+          <img src="assets/logo-circle.png" alt="MBL">
+          <span class="brand-text"><b data-i18n="brand_name">Baraa Lafi</b></span>
         </div>
-        <p data-i18n="hero_lead" style="max-width:38ch;">Young researcher in economics, currently studying at the Paris School of Economics. My work focuses on economic growth, institutions and development.</p>
+        <p data-i18n="hero_lead">Master's student at the Paris School of Economics, interested in monetary–fiscal interaction, sovereign risk and public finances in the euro area.</p>
       </div>
       <div>
         <h4 data-i18n="footer_quick">Quick links</h4>
         <a href="index.html" data-i18n="nav_home">Home</a>
-        <a href="publications.html" data-i18n="nav_publications">Publications</a>
-        <a href="articles.html" data-i18n="nav_articles">Articles</a>
+        <a href="publications.html" data-i18n="nav_publications">Research</a>
+        <a href="articles.html" data-i18n="nav_articles">Writings</a>
         <a href="teaching.html" data-i18n="nav_teaching">Teaching</a>
         <a href="cv.html" data-i18n="nav_cv">CV</a>
       </div>
@@ -328,7 +234,7 @@ html[data-theme="dark"] .fe-chip.active { background: var(--gold); border-color:
         <h4 data-i18n="footer_contact">Contact</h4>
         <a href="mailto:baraa@baraalafi.com">baraa@baraalafi.com</a>
         <a href="contact.html" data-i18n="nav_contact">Contact</a>
-        <div class="socials" style="margin-top:12px;">
+        <div class="socials">
           <a href="https://www.researchgate.net/profile/Baraa-Lafi?ev=hdr_xprf" target="_blank" rel="noopener" aria-label="ResearchGate">R</a>
           <a href="https://www.linkedin.com/in/baraa-lafi-/?skipRedirect=true" target="_blank" rel="noopener" aria-label="LinkedIn">in</a>
           <a href="https://x.com/baraa_lafi_" target="_blank" rel="noopener" aria-label="X">X</a>
@@ -343,7 +249,7 @@ html[data-theme="dark"] .fe-chip.active { background: var(--gold); border-color:
   </div>
 </footer>
 <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
-<script src="app.js"></script>
+<script src="app.js?v=202612232200"></script>
 <script>
 /* Interactive figures for "Between Forecast and Execution".
    Everything is drawn as inline SVG from the DATA block below, in both
@@ -961,78 +867,6 @@ html[data-theme="dark"] .fe-chip.active { background: var(--gold); border-color:
     lastW = window.innerWidth;
     clearTimeout(rt); rt = setTimeout(renderAll, 180);
   });
-})();
-</script>
-<script>
-/* Self-contained language-block toggle.
-   This does NOT depend on app.js's internals -- it only watches the <html lang="">
-   attribute, which every version of app.js has always set on language switch.
-   That way this page keeps translating correctly even if an older cached
-   app.js (without the newer share/translation helpers) is being served. */
-(function () {
-  function toggleLangBlocks() {
-    var lang = (document.documentElement.getAttribute('lang') || 'en').trim();
-    if (['en', 'ar'].indexOf(lang) === -1) lang = 'en';
-    document.querySelectorAll('[data-lang-block]').forEach(function (el) {
-      el.style.display = (el.getAttribute('data-lang-block') === lang) ? 'block' : 'none';
-    });
-  }
-  toggleLangBlocks();
-  if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', toggleLangBlocks);
-  }
-  new MutationObserver(toggleLangBlocks).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
-})();
-
-/* Self-contained share bar (copy link / Facebook / Gmail).
-   Also independent of app.js, for the same staleness-proofing reason. */
-(function () {
-  function init() {
-    var fb = document.getElementById('share-fb');
-    if (fb) fb.href = 'https://www.facebook.com/sharer/sharer.php?u=' + encodeURIComponent(window.location.href);
-
-    var xShare = document.getElementById('share-x');
-    if (xShare) xShare.href = 'https://twitter.com/intent/tweet?url=' + encodeURIComponent(window.location.href) + '&text=' + encodeURIComponent(document.title);
-
-    var gmail = document.getElementById('share-gmail');
-    if (gmail) {
-      gmail.href = 'https://mail.google.com/mail/?view=cm&fs=1&su=' + encodeURIComponent(document.title) +
-        '&body=' + encodeURIComponent(document.title + '\n' + window.location.href);
-    }
-
-    var copyBtn = document.getElementById('share-copy');
-    var copiedMsg = document.getElementById('share-copied-msg');
-    if (copyBtn && !copyBtn.dataset.shareBound) {
-      copyBtn.dataset.shareBound = '1';
-      copyBtn.addEventListener('click', function () {
-        function done() {
-          if (copiedMsg) {
-            copiedMsg.hidden = false;
-            clearTimeout(copyBtn._t);
-            copyBtn._t = setTimeout(function () { copiedMsg.hidden = true; }, 2500);
-          }
-        }
-        if (navigator.clipboard && navigator.clipboard.writeText) {
-          navigator.clipboard.writeText(window.location.href).then(done).catch(done);
-        } else {
-          var tmp = document.createElement('input');
-          tmp.value = window.location.href;
-          document.body.appendChild(tmp);
-          tmp.select();
-          try { document.execCommand('copy'); } catch (e) {}
-          document.body.removeChild(tmp);
-          done();
-        }
-      });
-    }
-  }
-  if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', init);
-  } else {
-    init();
-  }
-  // Re-sync the Gmail link if the page title changes later (e.g. once app.js translates it).
-  new MutationObserver(init).observe(document.querySelector('title'), { childList: true });
 })();
 </script>
 </body>
