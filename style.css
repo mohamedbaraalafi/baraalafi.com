@@ -40,7 +40,7 @@
   --link: var(--navy-500);
   --tint: #E9F1FC;               /* a row under the pointer */
   --accent-text: #FFFFFF;
-  --panel: #0D1F3C;              /* thesis block and footer */
+  --panel: #0D1F3C;              /* the navy panels, the same in both themes */
   --panel-text: #C9D3E0;
   --success: #22C55E;
   --warning: #F59E0B;
@@ -79,7 +79,6 @@ html[data-theme="dark"] {
   --title: #F8FAFC;
   --tint: #14203A;
   --accent-text: #0B1120;
-  --panel: #111827;
   --panel-text: #CBD5E1;
   --success: #4ADE80;
   --warning: #FBBF24;
