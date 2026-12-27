@@ -69,7 +69,7 @@ const I18N = {
     cv_skill_10: "LaTeX",
     cv_skill_3: "Causal inference: RCT, DiD, IV, RDD, synthetic control", cv_skill_4: "DSGE: RBC, New Keynesian, open economy",
 
-    pub1_date: "March 2026", pub1_type: "Working Paper", pub1_status: "Draft available",
+    pub1_date: "March 2026, revised December 2026", pub1_type: "Working Paper", pub1_status: "Draft available",
     pub1_title: "What Would Saudi Arabia Look Like Without Vision 2030? Early Evidence from Synthetic Controls",
 
     pub7_date: "August 2026", pub7_type: "Replication & Extension", pub7_status: "Draft available",
@@ -204,7 +204,7 @@ const I18N = {
     cv_skill_10: "LaTeX",
     cv_skill_3: "الاستدلال السببي: RCT وDiD وIV وRDD والرقابة الاصطناعية", cv_skill_4: "نماذج DSGE: RBC والكينزية الجديدة والاقتصاد المفتوح", cv_skill_5: "نماذج الوكلاء غير المتجانسين (HANK)",
 
-    pub1_date: "مارس 2026", pub1_type: "ورقة عمل", pub1_status: "مسودة متاحة",
+    pub1_date: "مارس 2026، نسخة منقّحة ديسمبر 2026", pub1_type: "ورقة عمل", pub1_status: "مسودة متاحة",
     pub1_title: "كيف كان يمكن أن يبدو حال المملكة العربية السعودية بدون رؤية 2030؟ أدلة مبكرة من طريقة الرقابة الاصطناعية",
 
     pub7_date: "أوت 2026", pub7_type: "إعادة إنتاج وتوسيع", pub7_status: "مسودة متاحة",
